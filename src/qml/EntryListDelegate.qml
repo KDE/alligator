@@ -1,6 +1,7 @@
 /**
  * SPDX-FileCopyrightText: 2020 Tobias Fella <tobias.fella@kde.org>
  * SPDX-FileCopyrightText: 2022 Devin Lin <devin@kde.org>
+ * SPDX-FileCopyrightText: 2026 Giuseppe Calà <giuseppe.cala@mailbox.org>
  *
  * SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
  */
@@ -43,7 +44,9 @@ Delegates.IndicatorItemDelegate {
             entryTitle: delegate.title,
             baseUrl: delegate.baseUrl,
             link: delegate.link,
-            favorite: delegate.favorite
+            favorite: delegate.favorite,
+            entriesModel: ListView.view.model,
+            currentIndex: ListView.view.model.indexOfId(delegate.id)
         });
     }
 

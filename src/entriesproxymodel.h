@@ -1,5 +1,6 @@
 /*
  * SPDX-FileCopyrightText: 2021 Dimitris Kardarakos <dimkard@posteo.net>
+ * SPDX-FileCopyrightText: 2026 Giuseppe Calà <giuseppe.cala@mailbox.org>
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -26,6 +27,9 @@ public:
     ~EntriesProxyModel() override;
 
     bool filterAcceptsRow(int source_row, const QModelIndex &source_parent) const override;
+
+    Q_INVOKABLE QVariantMap get(int row) const;
+    Q_INVOKABLE int indexOfId(const QString &entryId) const;
 
     bool onlyUnread() const;
     bool onlyFavorite() const;

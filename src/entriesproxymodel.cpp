@@ -1,5 +1,6 @@
 /*
  * SPDX-FileCopyrightText: 2021 Dimitris Kardarakos <dimkard@posteo.net>
+ * SPDX-FileCopyrightText: 2026 Giuseppe Calà <giuseppe.cala@mailbox.org>
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -80,6 +81,30 @@ bool EntriesProxyModel::onlyFavorite() const
 bool EntriesProxyModel::onlyUnread() const
 {
     return m_onlyUnread;
+}
+
+QVariantMap EntriesProxyModel::get(int row) const
+{
+    QVariantMap result;
+    const auto idx = index(row, 0);
+    if (!idx.isValid()) {
+        return result;
+    }
+    const auto roles = roleNames();
+    for (auto it = roles.begin(); it != roles.end(); ++it) {
+        result[QString::fromUtf8(it.value())] = data(idx, it.key());
+    }
+    return result;
+}
+
+int EntriesProxyModel::indexOfId(const QString &entryId) const
+{
+    for (int i = 0; i < rowCount(); ++i) {
+        if (data(index(i, 0), EntriesModel::IdRole).toString() == entryId) {
+            return i;
+        }
+    }
+    return -1;
 }
 
 bool EntriesProxyModel::filterAcceptsRow(int source_row, const QModelIndex &source_parent) const

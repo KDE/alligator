@@ -1,5 +1,6 @@
 /**
  * SPDX-FileCopyrightText: 2020 Tobias Fella <tobias.fella@kde.org>
+ * SPDX-FileCopyrightText: 2026 Giuseppe Calà <giuseppe.cala@mailbox.org>
  *
  * SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
  */
@@ -12,7 +13,7 @@ import org.kde.kirigami as Kirigami
 
 import org.kde.alligator
 
-Kirigami.ScrollablePage {
+Kirigami.Page {
     id: page
 
     property string feedTitle
@@ -23,10 +24,36 @@ Kirigami.ScrollablePage {
     property string link
     property bool favorite
 
+    property var entriesModel: null
+    property int currentIndex: -1
+
     title: feedTitle
 
-    ContentHelper {
-        id: contentHelper
+    function syncFromModel(idx) {
+        if (!entriesModel || idx < 0 || idx >= entriesModel.rowCount())
+            return;
+        const entry = entriesModel.get(idx);
+        page.feedTitle = entry.feedTitle;
+        page.entryId = entry.id;
+        page.entryTitle = entry.title;
+        page.baseUrl = entry.baseUrl;
+        page.link = entry.link;
+        page.favorite = entry.favorite;
+        page.content = entry.content;
+        page.currentIndex = idx;
+        Database.setRead(entry.id, true);
+    }
+
+    onEntriesModelChanged: {
+        if (entriesModel && currentIndex >= 0 && articleList.currentIndex !== currentIndex) {
+            articleList.currentIndex = currentIndex;
+        }
+    }
+
+    onCurrentIndexChanged: {
+        if (entriesModel && articleList.currentIndex !== currentIndex) {
+            articleList.currentIndex = currentIndex;
+        }
     }
 
     onEntryIdChanged: {
@@ -39,30 +66,58 @@ Kirigami.ScrollablePage {
         Kirigami.Theme.inherit: false
     }
 
-    ColumnLayout {
-        id: layout
+    ListView {
+        id: articleList
+        anchors.fill: parent
+        orientation: ListView.Horizontal
+        snapMode: ListView.SnapOneItem
+        highlightRangeMode: ListView.StrictlyEnforceRange
+        boundsBehavior: Flickable.StopAtBounds
+        clip: true
+        model: page.entriesModel
 
-        Kirigami.SelectableLabel {
-            text: page.entryTitle
-            wrapMode: Text.WordWrap
-            Layout.fillWidth: true
-            font.pointSize: Kirigami.Theme.defaultFont.pointSize * 1.35
+        onCurrentIndexChanged: {
+            page.syncFromModel(currentIndex);
         }
 
-        Kirigami.SelectableLabel {
-            id: contentLabel
+        delegate: Controls.ScrollView {
+            id: articleScrollView
 
-            text: page.content
-            baseUrl: page.link
-            textFormat: Text.RichText
-            wrapMode: Text.WordWrap
-            Layout.fillWidth: true
-            onLinkActivated: link => contentHelper.openLink(link, page.baseUrl)
-            font.pointSize: !(AlligatorSettings.articleFontUseSystem) ? AlligatorSettings.articleFontSize : Kirigami.Theme.defaultFont.pointSize
+            required property string title
+            required property string content
+            required property string link
+            required property string baseUrl
+
+            width: articleList.width
+            height: articleList.height
+            clip: true
+            contentWidth: availableWidth
+
+            ContentHelper { id: delegateContentHelper }
+
+            ColumnLayout {
+                id: layout
+                width: articleScrollView.availableWidth
+
+                Kirigami.SelectableLabel {
+                    text: articleScrollView.title
+                    wrapMode: Text.WordWrap
+                    Layout.fillWidth: true
+                    font.pointSize: Kirigami.Theme.defaultFont.pointSize * 1.35
+                }
+
+                Kirigami.SelectableLabel {
+                    text: delegateContentHelper.adjustedContent(layout.width, font.pixelSize, articleScrollView.content)
+                    baseUrl: articleScrollView.link
+                    textFormat: Text.RichText
+                    wrapMode: Text.WordWrap
+                    Layout.fillWidth: true
+                    onLinkActivated: url => delegateContentHelper.openLink(url, articleScrollView.baseUrl)
+                    font.pointSize: !(AlligatorSettings.articleFontUseSystem) ? AlligatorSettings.articleFontSize : Kirigami.Theme.defaultFont.pointSize
+                }
+            }
         }
     }
-
-    onWidthChanged: contentLabel.text = contentHelper.adjustedContent(layout.width, font.pixelSize, page.content)
 
     actions: [
         Kirigami.Action {
