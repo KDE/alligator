@@ -1,4 +1,5 @@
 /**
+ * SPDX-FileCopyrightText: 2026 Giuseppe Calà <giuseppe.cala@mailbox.org>
  * SPDX-FileCopyrightText: 2022 Devin Lin <devin@kde.org>
  * SPDX-FileCopyrightText: 2021 Dimitris Kardarakos <dimkard@posteo.net>
  * SPDX-FileCopyrightText: 2020 Tobias Fella <tobias.fella@kde.org>
@@ -146,6 +147,7 @@ Kirigami.GlobalDrawer {
             }
 
             delegate: Delegates.RoundedItemDelegate {
+                id: feedDelegate
                 required property Feed feed
 
                 Controls.ButtonGroup.group: pageButtonGroup
@@ -166,6 +168,21 @@ Kirigami.GlobalDrawer {
                 Controls.ToolTip.visible: hovered && AlligatorSettings.sidebarCollapsed
                 Controls.ToolTip.text: feed.displayName || feed.name
                 Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
+
+                contentItem: RowLayout {
+                    spacing: Kirigami.Units.smallSpacing
+
+                    Delegates.DefaultContentItem {
+                        itemDelegate: feedDelegate
+                        Layout.fillWidth: true
+                    }
+
+                    Kirigami.Badge {
+                        visible: !AlligatorSettings.sidebarCollapsed && feedDelegate.feed.unreadEntryCount > 0
+                        text: feedDelegate.feed.unreadEntryCount
+                        Layout.alignment: Qt.AlignVCenter | Qt.AlignRight
+                    }
+                }
             }
         }
 
