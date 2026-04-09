@@ -26,6 +26,7 @@ Kirigami.Page {
 
     property var entriesModel: null
     property int currentIndex: -1
+    property bool read: false
 
     title: feedTitle
 
@@ -39,9 +40,13 @@ Kirigami.Page {
         page.baseUrl = entry.baseUrl;
         page.link = entry.link;
         page.favorite = entry.favorite;
+        page.read = entry.read;
         page.content = entry.content;
         page.currentIndex = idx;
-        Database.setRead(entry.id, true);
+        if (!entry.read) {
+            Database.setRead(entry.id, true);
+            page.read = true;
+        }
     }
 
     onEntriesModelChanged: {
@@ -57,7 +62,10 @@ Kirigami.Page {
     }
 
     onEntryIdChanged: {
-        Database.setRead(page.entryId, true);
+        if (!page.read) {
+            Database.setRead(page.entryId, true);
+            page.read = true;
+        }
     }
 
     background: Rectangle {
@@ -124,6 +132,14 @@ Kirigami.Page {
             text: i18n("Open in Browser")
             icon.name: "globe"
             onTriggered: Qt.openUrlExternally(page.link)
+        },
+        Kirigami.Action {
+            text: page.read ? i18nc("@action:button", "Mark as Unread") : i18nc("@action:button", "Mark as Read")
+            icon.name: page.read ? "mail-mark-unread" : "mail-mark-read"
+            onTriggered: {
+                Database.setRead(page.entryId, !page.read);
+                page.read = !page.read;
+            }
         },
         Kirigami.Action {
             text: page.favorite ? i18nc("@action:button", "Remove from Favorites") : i18nc("@action:button", "Add to Favorites")
