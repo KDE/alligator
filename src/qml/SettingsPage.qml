@@ -1,5 +1,6 @@
 /**
  * SPDX-FileCopyrightText: 2020 Tobias Fella <tobias.fella@kde.org>
+ * SPDX-FileCopyrightText: 2026 Giuseppe Calà <giuseppe.cala@mailbox.org>
  *
  * SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
  */
@@ -24,6 +25,7 @@ FormCard.FormCardPage {
     }
     FormCard.FormCard {
         FormCard.AbstractFormDelegate {
+            id: deleteCard
             contentItem: RowLayout {
                 Controls.Label {
                     Layout.fillWidth: true
@@ -47,6 +49,19 @@ FormCard.FormCardPage {
                     onActivated: index => AlligatorSettings.deleteAfterType = index
                 }
             }
+        }
+
+        FormCard.FormDelegateSeparator {
+            below: oldestSwitch; above: deleteCard
+            visible: !Kirigami.Settings.isMobile
+        }
+
+
+        FormCard.FormSwitchDelegate {
+            id: oldestSwitch
+            text: i18nc("@option:check", "Show oldest articles first")
+            checked: AlligatorSettings.oldestFirst
+            onToggled: AlligatorSettings.oldestFirst = checked
         }
     }
 

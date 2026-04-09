@@ -1,5 +1,6 @@
 /**
  * SPDX-FileCopyrightText: 2020 Tobias Fella <tobias.fella@kde.org>
+ * SPDX-FileCopyrightText: 2026 Giuseppe Calà <giuseppe.cala@mailbox.org>
  *
  * SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
  */
@@ -151,6 +152,7 @@ Kirigami.ScrollablePage {
         id: proxyModel
         onlyUnread: page.onlyUnread
         onlyFavorite: page.onlyFavorite
+        sortOldestFirst: AlligatorSettings.oldestFirst
         sourceModel: entriesModel
     }
 

@@ -13,6 +13,7 @@ EntriesProxyModel::EntriesProxyModel(QObject *parent)
     : QSortFilterProxyModel(parent)
     , m_onlyUnread(false)
     , m_onlyFavorite(false)
+    , m_sortOldestFirst(false)
 {
     connect(&Database::instance(), &Database::entryReadChanged, this, [this]() {
         slotInvalidateFilter();
@@ -105,6 +106,28 @@ int EntriesProxyModel::indexOfId(const QString &entryId) const
         }
     }
     return -1;
+}
+
+bool EntriesProxyModel::sortOldestFirst() const
+{
+    return m_sortOldestFirst;
+}
+
+void EntriesProxyModel::setSortOldestFirst(bool oldestFirst)
+{
+    if (m_sortOldestFirst == oldestFirst) {
+        return;
+    }
+    m_sortOldestFirst = oldestFirst;
+    sort(0, m_sortOldestFirst ? Qt::AscendingOrder : Qt::DescendingOrder);
+    Q_EMIT sortOldestFirstChanged();
+}
+
+bool EntriesProxyModel::lessThan(const QModelIndex &left, const QModelIndex &right) const
+{
+    const auto leftDate = sourceModel()->data(left, EntriesModel::UpdatedRole).toDateTime();
+    const auto rightDate = sourceModel()->data(right, EntriesModel::UpdatedRole).toDateTime();
+    return leftDate < rightDate;
 }
 
 bool EntriesProxyModel::filterAcceptsRow(int source_row, const QModelIndex &source_parent) const

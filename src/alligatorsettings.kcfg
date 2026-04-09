@@ -25,5 +25,9 @@
       <label>Sidebar collapsed</label>
       <default>false</default>
     </entry>
+    <entry name="oldestFirst" type="Bool">
+      <label>Show oldest articles first</label>
+      <default>false</default>
+    </entry>
   </group>
 </kcfg>

@@ -21,6 +21,7 @@ class EntriesProxyModel : public QSortFilterProxyModel
 
     Q_PROPERTY(bool onlyUnread READ onlyUnread WRITE setOnlyUnread NOTIFY onlyUnreadChanged)
     Q_PROPERTY(bool onlyFavorite READ onlyFavorite WRITE setOnlyFavorite NOTIFY onlyFavoriteChanged)
+    Q_PROPERTY(bool sortOldestFirst READ sortOldestFirst WRITE setSortOldestFirst NOTIFY sortOldestFirstChanged)
 
 public:
     explicit EntriesProxyModel(QObject *parent = nullptr);
@@ -33,15 +34,22 @@ public:
 
     bool onlyUnread() const;
     bool onlyFavorite() const;
+    bool sortOldestFirst() const;
     void setOnlyUnread(bool onlyUnread);
     void setOnlyFavorite(bool onlyFavorite);
+    void setSortOldestFirst(bool oldestFirst);
 
 Q_SIGNALS:
     void onlyUnreadChanged();
     void onlyFavoriteChanged();
+    void sortOldestFirstChanged();
+
+protected:
+    bool lessThan(const QModelIndex &left, const QModelIndex &right) const override;
 
 private:
     void slotInvalidateFilter();
     bool m_onlyUnread;
     bool m_onlyFavorite;
+    bool m_sortOldestFirst;
 };
