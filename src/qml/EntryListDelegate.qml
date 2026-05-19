@@ -38,15 +38,8 @@ Delegates.IndicatorItemDelegate {
             pageStack.pop();
         }
         pageStack.push(Qt.resolvedUrl("EntryPage.qml"), {
-            feedTitle: feedTitle,
-            entryId: delegate.id,
-            content: delegate.content,
-            entryTitle: delegate.title,
-            baseUrl: delegate.baseUrl,
-            link: delegate.link,
-            favorite: delegate.favorite,
             entriesModel: ListView.view.model,
-            currentIndex: ListView.view.model.indexOfId(delegate.id)
+            initialIndex: ListView.view.model.indexOfId(delegate.id)
         });
     }
 

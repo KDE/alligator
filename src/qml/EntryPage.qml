@@ -16,54 +16,35 @@ import org.kde.alligator
 Kirigami.Page {
     id: page
 
-    property string feedTitle
-    property string entryTitle
-    property string content
-    property string entryId
-    property string baseUrl
-    property string link
-    property bool favorite
-
     property var entriesModel: null
-    property int currentIndex: -1
+    property int initialIndex: -1
+
+    readonly property var currentEntry: (entriesModel
+            && articleList.currentIndex >= 0
+            && articleList.currentIndex < entriesModel.rowCount())
+        ? entriesModel.get(articleList.currentIndex)
+        : null
+
+    readonly property string feedTitle:  currentEntry ? currentEntry.feedTitle : ""
+    readonly property string entryTitle: currentEntry ? currentEntry.title : ""
+    readonly property string content:    currentEntry ? currentEntry.content : ""
+    readonly property string entryId:    currentEntry ? currentEntry.id : ""
+    readonly property string baseUrl:    currentEntry ? currentEntry.baseUrl : ""
+    readonly property string link:       currentEntry ? currentEntry.link : ""
+
+    property bool favorite: false
     property bool read: false
 
     title: feedTitle
 
-    function syncFromModel(idx) {
-        if (!entriesModel || idx < 0 || idx >= entriesModel.rowCount())
+    onCurrentEntryChanged: {
+        if (!currentEntry) {
             return;
-        const entry = entriesModel.get(idx);
-        page.feedTitle = entry.feedTitle;
-        page.entryId = entry.id;
-        page.entryTitle = entry.title;
-        page.baseUrl = entry.baseUrl;
-        page.link = entry.link;
-        page.favorite = entry.favorite;
-        page.read = entry.read;
-        page.content = entry.content;
-        page.currentIndex = idx;
-        if (!entry.read) {
-            Database.setRead(entry.id, true);
-            page.read = true;
         }
-    }
-
-    onEntriesModelChanged: {
-        if (entriesModel && currentIndex >= 0 && articleList.currentIndex !== currentIndex) {
-            articleList.currentIndex = currentIndex;
-        }
-    }
-
-    onCurrentIndexChanged: {
-        if (entriesModel && articleList.currentIndex !== currentIndex) {
-            articleList.currentIndex = currentIndex;
-        }
-    }
-
-    onEntryIdChanged: {
-        if (!page.read) {
-            Database.setRead(page.entryId, true);
+        page.favorite = currentEntry.favorite;
+        page.read = currentEntry.read;
+        if (!currentEntry.read) {
+            Database.setRead(currentEntry.id, true);
             page.read = true;
         }
     }
@@ -83,10 +64,7 @@ Kirigami.Page {
         boundsBehavior: Flickable.StopAtBounds
         clip: true
         model: page.entriesModel
-
-        onCurrentIndexChanged: {
-            page.syncFromModel(currentIndex);
-        }
+        currentIndex: page.initialIndex
 
         delegate: Controls.ScrollView {
             id: articleScrollView
