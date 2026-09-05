@@ -29,5 +29,13 @@
       <label>Show oldest articles first</label>
       <default>false</default>
     </entry>
+    <entry name="onlyUnread" type="Bool">
+      <label>Only show unread items</label>
+      <default>false</default>
+    </entry>
+    <entry name="onlyFavorite" type="Bool">
+      <label>Only show favorites</label>
+      <default>false</default>
+    </entry>
   </group>
 </kcfg>

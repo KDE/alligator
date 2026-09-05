@@ -18,8 +18,11 @@ Kirigami.ScrollablePage {
 
     property Feed feed
     property string groupName
-    property bool onlyUnread: false
-    property bool onlyFavorite: false
+    property bool onlyUnread: AlligatorSettings.onlyUnread
+    property bool onlyFavorite: AlligatorSettings.onlyFavorite
+
+    onOnlyUnreadChanged: AlligatorSettings.onlyUnread = onlyUnread
+    onOnlyFavoriteChanged: AlligatorSettings.onlyFavorite = onlyFavorite
 
     supportsRefreshing: true
 
