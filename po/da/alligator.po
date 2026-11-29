@@ -1,0 +1,474 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the alligator package.
+#
+# SPDX-FileCopyrightText: 2026 Anders Lund <anders@alweb.dk>
+msgid ""
+msgstr ""
+"Project-Id-Version: alligator\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-05 00:44+0000\n"
+"PO-Revision-Date: 2026-11-28 16:07+0100\n"
+"Last-Translator: Anders Lund <anders@alweb.dk>\n"
+"Language-Team: Danish <kde-i18n-da@kde.org>\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Anders Lund"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "anders@alweb.dk"
+
+#: database.cpp:84 database.cpp:378
+#, kde-format
+msgid "Default"
+msgstr "Standard"
+
+#: database.cpp:85 database.cpp:379
+#, kde-format
+msgid "Default Feed Group"
+msgstr "Standard feed-gruppe"
+
+#: fetcher.cpp:255
+#, kde-format
+msgid "Invalid XML"
+msgstr "Ugyldig XML"
+
+#: fetcher.cpp:257
+#, kde-format
+msgid "No parser accepted the XML"
+msgstr "Ingen fortolker kunne oversætte XML-data"
+
+#: fetcher.cpp:259
+#, kde-format
+msgid "Error while parsing feed"
+msgstr "Fejl ved indlæsning af feed"
+
+#: main.cpp:58 qml/AlligatorGlobalDrawer.qml:56
+#, kde-format
+msgid "Alligator"
+msgstr "Alligator"
+
+#: main.cpp:65
+#, kde-format
+msgid "Feed Reader"
+msgstr "Feed-læser"
+
+#: main.cpp:68
+#, kde-format
+msgid "© 2020-2024 KDE Community"
+msgstr "© 2020-2024 KDE Community"
+
+#: main.cpp:69
+#, kde-format
+msgid "Tobias Fella"
+msgstr "Tobias Fella"
+
+#: main.cpp:82
+#, kde-format
+msgid "RSS/Atom Feed Reader"
+msgstr "RSS/Atom feed-læser"
+
+#: main.cpp:84
+#, kde-format
+msgid "Adds a new feed to database."
+msgstr "Tilføjer nyt feed til databasen."
+
+#: main.cpp:85
+#, kde-format
+msgid "feed URL"
+msgstr "feed URL"
+
+#: qml/AddFeedDialog.qml:19
+#, kde-format
+msgid "Add Feed"
+msgstr "Tilføj feed"
+
+#: qml/AddFeedDialog.qml:44
+#, kde-format
+msgid "URL:"
+msgstr "URL:"
+
+#: qml/AddFeedDialog.qml:50
+#, kde-format
+msgid "Mark entries as read"
+msgstr "Marker artikler som læst"
+
+#: qml/AlligatorGlobalDrawer.qml:95 qml/AlligatorGlobalDrawer.qml:108
+#, kde-format
+msgid "All Feeds"
+msgstr "Alle feed"
+
+#: qml/AlligatorGlobalDrawer.qml:181 qml/SettingsPage.qml:20
+#, kde-format
+msgid "Settings"
+msgstr "Indstillinger"
+
+#: qml/AlligatorGlobalDrawer.qml:195
+#, kde-format
+msgid "Manage Feeds"
+msgstr "Håndter Feeds"
+
+#: qml/AlligatorGlobalDrawer.qml:210
+#, kde-format
+msgid "About"
+msgstr "Om"
+
+#: qml/EditFeedDialog.qml:15
+#, kde-format
+msgid "Edit Feed"
+msgstr "Redigér feed"
+
+#: qml/EditFeedDialog.qml:33
+#, kde-format
+msgid "Feed URL:"
+msgstr "Feed URL:"
+
+#: qml/EditFeedDialog.qml:41
+#, kde-format
+msgid "Display Name:"
+msgstr "Vist navn:"
+
+#: qml/EditFeedDialog.qml:51
+#, kde-format
+msgid "Group:"
+msgstr "Gruppe:"
+
+#: qml/EntryListDelegate.qml:74
+#, kde-format
+msgctxt "by <author(s)>"
+msgid "by"
+msgstr "af"
+
+#: qml/EntryListPage.qml:48
+#, kde-format
+msgid "Refresh"
+msgstr "Genindlæs"
+
+#: qml/EntryListPage.qml:54
+#, kde-format
+msgctxt "@action:button"
+msgid "Mark all read"
+msgstr "Marker alle som læst"
+
+#: qml/EntryListPage.qml:66
+#, kde-format
+msgid "Details"
+msgstr "Detaljer"
+
+#: qml/EntryListPage.qml:89
+#, kde-format
+msgid "Expand sidebar"
+msgstr "Udvid sidepanel"
+
+#: qml/EntryListPage.qml:89
+#, kde-format
+msgid "Collapse sidebar"
+msgstr "Fold sidepanel sammen"
+
+#: qml/EntryListPage.qml:100
+#, kde-format
+msgid "All Entries"
+msgstr "Alle artikler"
+
+#: qml/EntryListPage.qml:111
+#, kde-format
+msgid "Error"
+msgstr "Fejl"
+
+#: qml/EntryListPage.qml:112 qml/EntryListPage.qml:135
+#, kde-format
+msgid "Error (%1): %2"
+msgstr "Fejl (%1): %2"
+
+#: qml/EntryListPage.qml:128
+#, kde-format
+msgid "No unread entries available"
+msgstr "Ingen ulæste artikler"
+
+#: qml/EntryListPage.qml:130
+#, kde-format
+msgid "No favorite entries available"
+msgstr "Ingen favorit-artikler"
+
+#: qml/EntryListPage.qml:132
+#, kde-format
+msgid "No entries available"
+msgstr "Ingen artikler"
+
+#: qml/EntryListPage.qml:167
+#, kde-format
+msgid "All"
+msgstr "Alle"
+
+#: qml/EntryListPage.qml:176
+#, kde-format
+msgid "Unread"
+msgstr "Ulæste"
+
+#: qml/EntryListPage.qml:185
+#, kde-format
+msgid "Favorites"
+msgstr "Favoritter"
+
+#: qml/EntryPage.qml:69
+#, kde-format
+msgid "Open in Browser"
+msgstr "Åbn i browser"
+
+#: qml/EntryPage.qml:74
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove from Favorites"
+msgstr "Fjern fra favoritter"
+
+#: qml/EntryPage.qml:74
+#, kde-format
+msgctxt "@action:button"
+msgid "Add to Favorites"
+msgstr "Tilføj til favoritter"
+
+#: qml/EntryPage.qml:82
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Link"
+msgstr "Kopiér link"
+
+#: qml/FeedDetailsPage.qml:20
+#, kde-format
+msgctxt "<Feed Name> - Details"
+msgid "%1 - Details"
+msgstr "%1 - Detaljer"
+
+#: qml/FeedDetailsPage.qml:25
+#, kde-format
+msgid "Close"
+msgstr "Luk"
+
+#: qml/FeedDetailsPage.qml:46
+#, kde-format
+msgctxt "by <author(s)>"
+msgid "by %1"
+msgstr "af %1"
+
+#: qml/FeedDetailsPage.qml:54
+#, kde-format
+msgid "Subscribed since: %1"
+msgstr "Abonneret siden: %1"
+
+#: qml/FeedDetailsPage.qml:57
+#, kde-format
+msgid "last updated: %1"
+msgstr "sidst opdateret: %1"
+
+#: qml/FeedDetailsPage.qml:60
+#, kde-format
+msgid "%1 posts, %2 unread"
+msgstr "%1 artikler, %2 ulæste"
+
+#: qml/FeedGroupDialog.qml:24
+#, kde-format
+msgid "Feed Group"
+msgstr "Feed-gruppe"
+
+#: qml/FeedGroupDialog.qml:50
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Navn:"
+
+#: qml/FeedGroupDialog.qml:55
+#, kde-format
+msgid "A group with that name already exists."
+msgstr "En gruppe med dette navn findes allerede."
+
+#: qml/FeedGroupDialog.qml:64
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Description:"
+msgstr "Beskrivelse:"
+
+#: qml/FeedGroupDialog.qml:70
+#, kde-format
+msgctxt "@option:check"
+msgid "Set as default:"
+msgstr "Sæt som standard:"
+
+#: qml/FeedListDelegate.qml:29
+#, kde-format
+msgid "%1 unread entry"
+msgid_plural "%1 unread entries"
+msgstr[0] "%1 ulæst artikel"
+msgstr[1] "%1 ulæste artikler"
+
+#: qml/FeedListDelegate.qml:35
+#, kde-format
+msgctxt "'Feed' is an rss feed"
+msgid "Delete this Feed"
+msgstr "Slet dette feed"
+
+#: qml/FeedListDelegate.qml:50
+#, kde-format
+msgctxt "'Feed' is an rss feed"
+msgid "Edit this Feed"
+msgstr "Redigér dette feed"
+
+#: qml/FeedListPage.qml:18
+#, kde-format
+msgctxt "'Feeds' as in 'RSS Feeds'"
+msgid "Manage Feeds"
+msgstr "Håndtér feeds"
+
+#: qml/FeedListPage.qml:32
+#, kde-format
+msgid "Refresh All Feeds"
+msgstr "Genindlæs alle feeds"
+
+#: qml/FeedListPage.qml:38 qml/FeedListPage.qml:113
+#, kde-format
+msgid "Add Feed…"
+msgstr "Tilføj feed..."
+
+#: qml/FeedListPage.qml:45
+#, kde-format
+msgid "Manage Feed Groups"
+msgstr "Håndtér feed-grupper"
+
+#: qml/FeedListPage.qml:50
+#, kde-format
+msgid "Import Feeds…"
+msgstr "Importér feeds…"
+
+#: qml/FeedListPage.qml:55
+#, kde-format
+msgid "Export Feeds…"
+msgstr "Eksportér feeds..."
+
+#: qml/FeedListPage.qml:119
+#, kde-format
+msgid "No feeds added yet"
+msgstr "Ingen feeds tilføjet endnu"
+
+#: qml/FeedListPage.qml:125
+#, kde-format
+msgid "Import Feeds"
+msgstr "Importer feeds"
+
+#: qml/FeedListPage.qml:127 qml/FeedListPage.qml:135
+#, kde-format
+msgid "OPML Files (*.opml)"
+msgstr "OPML-filer (*.opml)"
+
+#: qml/FeedListPage.qml:127
+#, kde-format
+msgid "XML Files (*.xml)"
+msgstr "XML-filer (*.xml)"
+
+#: qml/FeedListPage.qml:127
+#, kde-format
+msgid "All Files (*)"
+msgstr "Alle filer (*)"
+
+#: qml/FeedListPage.qml:133
+#, kde-format
+msgid "Export Feeds"
+msgstr "Exportér feeds"
+
+#: qml/FeedListPage.qml:135
+#, kde-format
+msgid "All Files"
+msgstr "Alle filer"
+
+#: qml/GroupsListPage.qml:19
+#, kde-format
+msgid "Groups"
+msgstr "Grupper"
+
+#: qml/GroupsListPage.qml:24
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Add Group…"
+msgstr "Tilføj gruppe..."
+
+#: qml/GroupsListPage.qml:54
+#, kde-format
+msgctxt "@action:button"
+msgid "Set as Default"
+msgstr "Sæt som standard"
+
+#: qml/GroupsListPage.qml:67
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Fjern"
+
+#: qml/GroupsListPage.qml:83
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No groups created yet"
+msgstr "Ingen grupper oprettet endnu"
+
+#: qml/GroupsListPage.qml:88
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Group…"
+msgstr "Tilføj gruppe"
+
+#: qml/SettingsPage.qml:23
+#, kde-format
+msgctxt "@title"
+msgid "Article List"
+msgstr "Artikelliste"
+
+#: qml/SettingsPage.qml:32
+#, kde-format
+msgid "Delete after:"
+msgstr "Slet efter:"
+
+#: qml/SettingsPage.qml:45
+#, kde-format
+msgid "Never"
+msgstr "Aldrig"
+
+#: qml/SettingsPage.qml:45
+#, kde-format
+msgid "Articles"
+msgstr "Artikler"
+
+#: qml/SettingsPage.qml:45
+#, kde-format
+msgid "Days"
+msgstr "Dage"
+
+#: qml/SettingsPage.qml:45
+#, kde-format
+msgid "Weeks"
+msgstr "Uger"
+
+#: qml/SettingsPage.qml:45
+#, kde-format
+msgid "Months"
+msgstr "Måneder"
+
+#: qml/SettingsPage.qml:54
+#, kde-format
+msgid "Article"
+msgstr "Artikel"
+
+#: qml/SettingsPage.qml:61
+#, kde-format
+msgid "Font size:"
+msgstr "Skrift-størrelse"
+
+#: qml/SettingsPage.qml:70
+#, kde-format
+msgid "Use system default"
+msgstr "Brug systemets standard"
