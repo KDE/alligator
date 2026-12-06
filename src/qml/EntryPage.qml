@@ -16,8 +16,21 @@ import org.kde.alligator
 Kirigami.Page {
     id: page
 
-    property var entriesModel: null
-    property int initialIndex: -1
+    property var sourceEntries: null
+    property var entryIds: []
+    property string initialEntryId
+
+    EntriesProxyModel {
+        id: entriesModel
+        sourceModel: page.sourceEntries
+        entryIds: page.entryIds
+        sortOldestFirst: AlligatorSettings.oldestFirst
+    }
+
+    Component.onCompleted: {
+        articleList.currentIndex = entriesModel.indexOfId(page.initialEntryId);
+        articleList.positionViewAtIndex(articleList.currentIndex, ListView.Beginning);
+    }
 
     readonly property var currentEntry: (entriesModel
             && articleList.currentIndex >= 0
@@ -63,8 +76,7 @@ Kirigami.Page {
         highlightRangeMode: ListView.StrictlyEnforceRange
         boundsBehavior: Flickable.StopAtBounds
         clip: true
-        model: page.entriesModel
-        currentIndex: page.initialIndex
+        model: entriesModel
 
         delegate: Controls.ScrollView {
             id: articleScrollView

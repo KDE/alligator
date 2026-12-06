@@ -108,6 +108,40 @@ int EntriesProxyModel::indexOfId(const QString &entryId) const
     return -1;
 }
 
+QStringList EntriesProxyModel::ids() const
+{
+    QStringList result;
+    result.reserve(rowCount());
+    for (int i = 0; i < rowCount(); ++i) {
+        result << data(index(i, 0), EntriesModel::IdRole).toString();
+    }
+    return result;
+}
+
+QStringList EntriesProxyModel::entryIds() const
+{
+    return m_entryIds;
+}
+
+void EntriesProxyModel::setEntryIds(const QStringList &entryIds)
+{
+    if (m_entryIds == entryIds) {
+        return;
+    }
+
+#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
+    beginFilterChange();
+#endif
+    m_entryIds = entryIds;
+    m_entryIdSet = QSet<QString>(entryIds.cbegin(), entryIds.cend());
+#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
+    endFilterChange(QSortFilterProxyModel::Direction::Rows);
+#else
+    invalidateFilter();
+#endif
+    Q_EMIT entryIdsChanged();
+}
+
 bool EntriesProxyModel::sortOldestFirst() const
 {
     return m_sortOldestFirst;
@@ -136,6 +170,10 @@ bool EntriesProxyModel::filterAcceptsRow(int source_row, const QModelIndex &sour
 
     if (!QSortFilterProxyModel::filterAcceptsRow(source_row, source_parent)) {
         return false;
+    }
+
+    if (!m_entryIdSet.isEmpty()) {
+        return m_entryIdSet.contains(idx.data(EntriesModel::IdRole).toString());
     }
 
     if (m_onlyUnread) {

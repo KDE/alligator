@@ -37,9 +37,11 @@ Delegates.IndicatorItemDelegate {
         while (pageStack.depth > 1) {
             pageStack.pop();
         }
+        const listModel = ListView.view.model;
         pageStack.push(Qt.resolvedUrl("EntryPage.qml"), {
-            entriesModel: ListView.view.model,
-            initialIndex: ListView.view.model.indexOfId(delegate.id)
+            sourceEntries: listModel.sourceModel,
+            entryIds: listModel.ids(),
+            initialEntryId: delegate.id
         });
     }
 
