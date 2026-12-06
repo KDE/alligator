@@ -92,7 +92,15 @@ Kirigami.Page {
                     font.pointSize: Kirigami.Theme.defaultFont.pointSize * 1.35
                 }
 
-                Kirigami.SelectableLabel {
+                TextEdit {
+                    id: contentText
+
+                    readOnly: true
+                    selectByMouse: true
+                    activeFocusOnTab: false
+                    color: Kirigami.Theme.textColor
+                    selectedTextColor: Kirigami.Theme.highlightedTextColor
+                    selectionColor: Kirigami.Theme.highlightColor
                     text: delegateContentHelper.adjustedContent(layout.width, font.pixelSize, articleScrollView.content)
                     baseUrl: articleScrollView.link
                     textFormat: Text.RichText
@@ -100,6 +108,14 @@ Kirigami.Page {
                     Layout.fillWidth: true
                     onLinkActivated: url => delegateContentHelper.openLink(url, articleScrollView.baseUrl)
                     font.pointSize: !(AlligatorSettings.articleFontUseSystem) ? AlligatorSettings.articleFontSize : Kirigami.Theme.defaultFont.pointSize
+
+                    Accessible.role: Accessible.StaticText
+                    Accessible.selectableText: true
+                    Accessible.editable: false
+
+                    HoverHandler {
+                        cursorShape: contentText.hoveredLink ? Qt.PointingHandCursor : Qt.IBeamCursor
+                    }
                 }
             }
         }
