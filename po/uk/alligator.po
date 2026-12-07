@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-05 00:44+0000\n"
+"POT-Creation-Date: 2026-12-07 01:03+0000\n"
 "PO-Revision-Date: 2025-11-28 09:53+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -55,7 +55,7 @@ msgstr "Жоден із обробників не зміг обробити XML"
 msgid "Error while parsing feed"
 msgstr "Помилка під час обробки подачі"
 
-#: main.cpp:58 qml/AlligatorGlobalDrawer.qml:56
+#: main.cpp:58 qml/AlligatorGlobalDrawer.qml:57
 #, kde-format
 msgid "Alligator"
 msgstr "Alligator"
@@ -105,22 +105,22 @@ msgstr "Адреса:"
 msgid "Mark entries as read"
 msgstr "Позначити записи як прочитані"
 
-#: qml/AlligatorGlobalDrawer.qml:95 qml/AlligatorGlobalDrawer.qml:108
+#: qml/AlligatorGlobalDrawer.qml:96 qml/AlligatorGlobalDrawer.qml:109
 #, kde-format
 msgid "All Feeds"
 msgstr "Всі подачі"
 
-#: qml/AlligatorGlobalDrawer.qml:181 qml/SettingsPage.qml:20
+#: qml/AlligatorGlobalDrawer.qml:198 qml/SettingsPage.qml:21
 #, kde-format
 msgid "Settings"
 msgstr "Параметри"
 
-#: qml/AlligatorGlobalDrawer.qml:195
+#: qml/AlligatorGlobalDrawer.qml:212
 #, kde-format
 msgid "Manage Feeds"
 msgstr "Керування подачами"
 
-#: qml/AlligatorGlobalDrawer.qml:210
+#: qml/AlligatorGlobalDrawer.qml:227
 #, kde-format
 msgid "About"
 msgstr "Про програму"
@@ -145,101 +145,115 @@ msgstr "Екранне ім'я:"
 msgid "Group:"
 msgstr "Група:"
 
-#: qml/EntryListDelegate.qml:74
+#: qml/EntryListDelegate.qml:72
 #, kde-format
 msgctxt "by <author(s)>"
 msgid "by"
 msgstr " "
 
-#: qml/EntryListPage.qml:48
+#: qml/EntryListPage.qml:49
 #, kde-format
 msgid "Refresh"
 msgstr "Оновити"
 
-#: qml/EntryListPage.qml:54
+#: qml/EntryListPage.qml:55
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark all read"
 msgstr "Позначити всі як прочитані"
 
-#: qml/EntryListPage.qml:66
+#: qml/EntryListPage.qml:67
 #, kde-format
 msgid "Details"
 msgstr "Подробиці"
 
-#: qml/EntryListPage.qml:89
+#: qml/EntryListPage.qml:90
 #, kde-format
 msgid "Expand sidebar"
 msgstr "Розгорнути бічну панель"
 
-#: qml/EntryListPage.qml:89
+#: qml/EntryListPage.qml:90
 #, kde-format
 msgid "Collapse sidebar"
 msgstr "Згорнути бічну панель"
 
-#: qml/EntryListPage.qml:100
+#: qml/EntryListPage.qml:101
 #, kde-format
 msgid "All Entries"
 msgstr "Усі записи"
 
-#: qml/EntryListPage.qml:111
+#: qml/EntryListPage.qml:112
 #, kde-format
 msgid "Error"
 msgstr "Помилка"
 
-#: qml/EntryListPage.qml:112 qml/EntryListPage.qml:135
+#: qml/EntryListPage.qml:113 qml/EntryListPage.qml:136
 #, kde-format
 msgid "Error (%1): %2"
 msgstr "Помилка (%1): %2"
 
-#: qml/EntryListPage.qml:128
+#: qml/EntryListPage.qml:129
 #, kde-format
 msgid "No unread entries available"
 msgstr "Немає непрочитаних записів"
 
-#: qml/EntryListPage.qml:130
+#: qml/EntryListPage.qml:131
 #, kde-format
 msgid "No favorite entries available"
 msgstr "Немає доступних записів улюбленого"
 
-#: qml/EntryListPage.qml:132
+#: qml/EntryListPage.qml:133
 #, kde-format
 msgid "No entries available"
 msgstr "Немає доступних записів"
 
-#: qml/EntryListPage.qml:167
+#: qml/EntryListPage.qml:169
 #, kde-format
 msgid "All"
 msgstr "Усі"
 
-#: qml/EntryListPage.qml:176
+#: qml/EntryListPage.qml:178
 #, kde-format
 msgid "Unread"
 msgstr "Непрочитані"
 
-#: qml/EntryListPage.qml:185
+#: qml/EntryListPage.qml:187
 #, kde-format
 msgid "Favorites"
 msgstr "Улюблене"
 
-#: qml/EntryPage.qml:69
+#: qml/EntryPage.qml:138
 #, kde-format
 msgid "Open in Browser"
 msgstr "Відкрити у браузері"
 
-#: qml/EntryPage.qml:74
+#: qml/EntryPage.qml:143
+#, fuzzy, kde-format
+#| msgid "Mark as unread"
+msgctxt "@action:button"
+msgid "Mark as Unread"
+msgstr "Позначити як непрочитане"
+
+#: qml/EntryPage.qml:143
+#, fuzzy, kde-format
+#| msgid "Mark as unread"
+msgctxt "@action:button"
+msgid "Mark as Read"
+msgstr "Позначити як непрочитане"
+
+#: qml/EntryPage.qml:151
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove from Favorites"
 msgstr "Вилучити з улюбленого"
 
-#: qml/EntryPage.qml:74
+#: qml/EntryPage.qml:151
 #, kde-format
 msgctxt "@action:button"
 msgid "Add to Favorites"
 msgstr "Додати до улюбленого"
 
-#: qml/EntryPage.qml:82
+#: qml/EntryPage.qml:159
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Link"
@@ -427,53 +441,59 @@ msgctxt "@action:button"
 msgid "Add Group…"
 msgstr "Додати групу…"
 
-#: qml/SettingsPage.qml:23
+#: qml/SettingsPage.qml:24
 #, kde-format
 msgctxt "@title"
 msgid "Article List"
 msgstr "Список статей"
 
-#: qml/SettingsPage.qml:32
+#: qml/SettingsPage.qml:34
 #, kde-format
 msgid "Delete after:"
 msgstr "Вилучати після:"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Never"
 msgstr "Ніколи"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Articles"
 msgstr "Статті"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Days"
 msgstr "Днів"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Weeks"
 msgstr "Тижнів"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Months"
 msgstr "Місяців"
 
-#: qml/SettingsPage.qml:54
+#: qml/SettingsPage.qml:62
+#, kde-format
+msgctxt "@option:check"
+msgid "Show oldest articles first"
+msgstr ""
+
+#: qml/SettingsPage.qml:69
 #, kde-format
 msgid "Article"
 msgstr "Стаття"
 
-#: qml/SettingsPage.qml:61
+#: qml/SettingsPage.qml:76
 #, kde-format
 msgid "Font size:"
 msgstr "Розмір шрифту:"
 
-#: qml/SettingsPage.qml:70
+#: qml/SettingsPage.qml:85
 #, kde-format
 msgid "Use system default"
 msgstr "Типовий системний"
@@ -510,9 +530,6 @@ msgstr "Типовий системний"
 
 #~ msgid "Configure Groups"
 #~ msgstr "Налаштування груп"
-
-#~ msgid "Mark as unread"
-#~ msgstr "Позначити як непрочитане"
 
 #~ msgid "Show all entries"
 #~ msgstr "Показати всі записи"

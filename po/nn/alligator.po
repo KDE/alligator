@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-05 00:44+0000\n"
+"POT-Creation-Date: 2026-12-07 01:03+0000\n"
 "PO-Revision-Date: 2026-08-03 19:37+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -54,7 +54,7 @@ msgstr "Inge tolkar godtok XML-en"
 msgid "Error while parsing feed"
 msgstr "Feil ved tolking av kjelda"
 
-#: main.cpp:58 qml/AlligatorGlobalDrawer.qml:56
+#: main.cpp:58 qml/AlligatorGlobalDrawer.qml:57
 #, kde-format
 msgid "Alligator"
 msgstr "Alligator"
@@ -104,22 +104,22 @@ msgstr "Adresse:"
 msgid "Mark entries as read"
 msgstr "Merk oppføringane som lesne"
 
-#: qml/AlligatorGlobalDrawer.qml:95 qml/AlligatorGlobalDrawer.qml:108
+#: qml/AlligatorGlobalDrawer.qml:96 qml/AlligatorGlobalDrawer.qml:109
 #, kde-format
 msgid "All Feeds"
 msgstr "Alle kjelder"
 
-#: qml/AlligatorGlobalDrawer.qml:181 qml/SettingsPage.qml:20
+#: qml/AlligatorGlobalDrawer.qml:198 qml/SettingsPage.qml:21
 #, kde-format
 msgid "Settings"
 msgstr "Innstillingar"
 
-#: qml/AlligatorGlobalDrawer.qml:195
+#: qml/AlligatorGlobalDrawer.qml:212
 #, kde-format
 msgid "Manage Feeds"
 msgstr "Handsam kjelder"
 
-#: qml/AlligatorGlobalDrawer.qml:210
+#: qml/AlligatorGlobalDrawer.qml:227
 #, kde-format
 msgid "About"
 msgstr "Om"
@@ -144,101 +144,117 @@ msgstr "Visingsnamn:"
 msgid "Group:"
 msgstr "Gruppe:"
 
-#: qml/EntryListDelegate.qml:74
+#: qml/EntryListDelegate.qml:72
 #, kde-format
 msgctxt "by <author(s)>"
 msgid "by"
 msgstr "av"
 
-#: qml/EntryListPage.qml:48
+#: qml/EntryListPage.qml:49
 #, kde-format
 msgid "Refresh"
 msgstr "Last om att"
 
-#: qml/EntryListPage.qml:54
+#: qml/EntryListPage.qml:55
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark all read"
 msgstr "Merk alle som lesne"
 
-#: qml/EntryListPage.qml:66
+#: qml/EntryListPage.qml:67
 #, kde-format
 msgid "Details"
 msgstr "Detaljar"
 
-#: qml/EntryListPage.qml:89
+#: qml/EntryListPage.qml:90
 #, kde-format
 msgid "Expand sidebar"
 msgstr "Utvid sidestolpen"
 
-#: qml/EntryListPage.qml:89
+#: qml/EntryListPage.qml:90
 #, kde-format
 msgid "Collapse sidebar"
 msgstr "Fald saman sidestolpen"
 
-#: qml/EntryListPage.qml:100
+#: qml/EntryListPage.qml:101
 #, kde-format
 msgid "All Entries"
 msgstr "Alle oppføringar"
 
-#: qml/EntryListPage.qml:111
+#: qml/EntryListPage.qml:112
 #, kde-format
 msgid "Error"
 msgstr "Feil"
 
-#: qml/EntryListPage.qml:112 qml/EntryListPage.qml:135
+#: qml/EntryListPage.qml:113 qml/EntryListPage.qml:136
 #, kde-format
 msgid "Error (%1): %2"
 msgstr "Feil (%1): %2"
 
-#: qml/EntryListPage.qml:128
+#: qml/EntryListPage.qml:129
 #, kde-format
 msgid "No unread entries available"
 msgstr "Finst ingen ulesne oppføringar"
 
-#: qml/EntryListPage.qml:130
+#: qml/EntryListPage.qml:131
 #, kde-format
 msgid "No favorite entries available"
 msgstr "Finst ingen favorittoppføringar"
 
-#: qml/EntryListPage.qml:132
+#: qml/EntryListPage.qml:133
 #, kde-format
 msgid "No entries available"
 msgstr "Finst ingen oppføringar"
 
-#: qml/EntryListPage.qml:167
+#: qml/EntryListPage.qml:169
 #, kde-format
 msgid "All"
 msgstr "Alle"
 
-#: qml/EntryListPage.qml:176
+#: qml/EntryListPage.qml:178
 #, kde-format
 msgid "Unread"
 msgstr "Ulesne"
 
-#: qml/EntryListPage.qml:185
+#: qml/EntryListPage.qml:187
 #, kde-format
 msgid "Favorites"
 msgstr "Favorittar"
 
-#: qml/EntryPage.qml:69
+#: qml/EntryPage.qml:138
 #, kde-format
 msgid "Open in Browser"
 msgstr "Opna i nettlesar"
 
-#: qml/EntryPage.qml:74
+#: qml/EntryPage.qml:143
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Mark all read"
+msgctxt "@action:button"
+msgid "Mark as Unread"
+msgstr "Merk alle som lesne"
+
+#: qml/EntryPage.qml:143
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Mark all read"
+msgctxt "@action:button"
+msgid "Mark as Read"
+msgstr "Merk alle som lesne"
+
+#: qml/EntryPage.qml:151
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove from Favorites"
 msgstr "Fjern frå favorittar"
 
-#: qml/EntryPage.qml:74
+#: qml/EntryPage.qml:151
 #, kde-format
 msgctxt "@action:button"
 msgid "Add to Favorites"
 msgstr "Legg til favorittar"
 
-#: qml/EntryPage.qml:82
+#: qml/EntryPage.qml:159
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Link"
@@ -424,53 +440,59 @@ msgctxt "@action:button"
 msgid "Add Group…"
 msgstr "Legg til gruppe …"
 
-#: qml/SettingsPage.qml:23
+#: qml/SettingsPage.qml:24
 #, kde-format
 msgctxt "@title"
 msgid "Article List"
 msgstr "Artikkelliste"
 
-#: qml/SettingsPage.qml:32
+#: qml/SettingsPage.qml:34
 #, kde-format
 msgid "Delete after:"
 msgstr "Slett etter:"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Never"
 msgstr "Aldri"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Articles"
 msgstr "Artiklar"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Days"
 msgstr "dagar"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Weeks"
 msgstr "veker"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Months"
 msgstr "månadar"
 
-#: qml/SettingsPage.qml:54
+#: qml/SettingsPage.qml:62
+#, kde-format
+msgctxt "@option:check"
+msgid "Show oldest articles first"
+msgstr ""
+
+#: qml/SettingsPage.qml:69
 #, kde-format
 msgid "Article"
 msgstr "Artikkel"
 
-#: qml/SettingsPage.qml:61
+#: qml/SettingsPage.qml:76
 #, kde-format
 msgid "Font size:"
 msgstr "Skriftstorleik:"
 
-#: qml/SettingsPage.qml:70
+#: qml/SettingsPage.qml:85
 #, kde-format
 msgid "Use system default"
 msgstr "Bruk systemstandard"

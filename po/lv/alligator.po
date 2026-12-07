@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-05 00:44+0000\n"
+"POT-Creation-Date: 2026-12-07 01:03+0000\n"
 "PO-Revision-Date: 2026-08-07 13:46+0300\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -53,7 +53,7 @@ msgstr "XML nepieņem parsētāju"
 msgid "Error while parsing feed"
 msgstr "Kļūda, parsējot plūsmu"
 
-#: main.cpp:58 qml/AlligatorGlobalDrawer.qml:56
+#: main.cpp:58 qml/AlligatorGlobalDrawer.qml:57
 #, kde-format
 msgid "Alligator"
 msgstr "Alligator"
@@ -103,22 +103,22 @@ msgstr "URL:"
 msgid "Mark entries as read"
 msgstr "Atzīmēt vienumus kā lasītus"
 
-#: qml/AlligatorGlobalDrawer.qml:95 qml/AlligatorGlobalDrawer.qml:108
+#: qml/AlligatorGlobalDrawer.qml:96 qml/AlligatorGlobalDrawer.qml:109
 #, kde-format
 msgid "All Feeds"
 msgstr "Visas plūsmas"
 
-#: qml/AlligatorGlobalDrawer.qml:181 qml/SettingsPage.qml:20
+#: qml/AlligatorGlobalDrawer.qml:198 qml/SettingsPage.qml:21
 #, kde-format
 msgid "Settings"
 msgstr "Iestatījumi"
 
-#: qml/AlligatorGlobalDrawer.qml:195
+#: qml/AlligatorGlobalDrawer.qml:212
 #, kde-format
 msgid "Manage Feeds"
 msgstr "Pārvaldīt plūsmas"
 
-#: qml/AlligatorGlobalDrawer.qml:210
+#: qml/AlligatorGlobalDrawer.qml:227
 #, kde-format
 msgid "About"
 msgstr "Par"
@@ -143,101 +143,117 @@ msgstr "Parādāmais nosaukums:"
 msgid "Group:"
 msgstr "Grupa:"
 
-#: qml/EntryListDelegate.qml:74
+#: qml/EntryListDelegate.qml:72
 #, kde-format
 msgctxt "by <author(s)>"
 msgid "by"
 msgstr "autors"
 
-#: qml/EntryListPage.qml:48
+#: qml/EntryListPage.qml:49
 #, kde-format
 msgid "Refresh"
 msgstr "Pārlādēt"
 
-#: qml/EntryListPage.qml:54
+#: qml/EntryListPage.qml:55
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark all read"
 msgstr "Atzīmēt kā lasītus"
 
-#: qml/EntryListPage.qml:66
+#: qml/EntryListPage.qml:67
 #, kde-format
 msgid "Details"
 msgstr "Informācija"
 
-#: qml/EntryListPage.qml:89
+#: qml/EntryListPage.qml:90
 #, kde-format
 msgid "Expand sidebar"
 msgstr "Izvērst sānu joslu"
 
-#: qml/EntryListPage.qml:89
+#: qml/EntryListPage.qml:90
 #, kde-format
 msgid "Collapse sidebar"
 msgstr "Sakļaut sānu joslu"
 
-#: qml/EntryListPage.qml:100
+#: qml/EntryListPage.qml:101
 #, kde-format
 msgid "All Entries"
 msgstr "Visi ieraksti"
 
-#: qml/EntryListPage.qml:111
+#: qml/EntryListPage.qml:112
 #, kde-format
 msgid "Error"
 msgstr "Kļūda"
 
-#: qml/EntryListPage.qml:112 qml/EntryListPage.qml:135
+#: qml/EntryListPage.qml:113 qml/EntryListPage.qml:136
 #, kde-format
 msgid "Error (%1): %2"
 msgstr "Kļūda (%1): %2"
 
-#: qml/EntryListPage.qml:128
+#: qml/EntryListPage.qml:129
 #, kde-format
 msgid "No unread entries available"
 msgstr "Nav pieejami nelasīti ieraksti"
 
-#: qml/EntryListPage.qml:130
+#: qml/EntryListPage.qml:131
 #, kde-format
 msgid "No favorite entries available"
 msgstr "Nav pieejami nelasīti ieraksti"
 
-#: qml/EntryListPage.qml:132
+#: qml/EntryListPage.qml:133
 #, kde-format
 msgid "No entries available"
 msgstr "Nav pieejami ieraksti"
 
-#: qml/EntryListPage.qml:167
+#: qml/EntryListPage.qml:169
 #, kde-format
 msgid "All"
 msgstr "Visi"
 
-#: qml/EntryListPage.qml:176
+#: qml/EntryListPage.qml:178
 #, kde-format
 msgid "Unread"
 msgstr "Nelasīts"
 
-#: qml/EntryListPage.qml:185
+#: qml/EntryListPage.qml:187
 #, kde-format
 msgid "Favorites"
 msgstr "Iecienītākie"
 
-#: qml/EntryPage.qml:69
+#: qml/EntryPage.qml:138
 #, kde-format
 msgid "Open in Browser"
 msgstr "Atvērt pārlūkā"
 
-#: qml/EntryPage.qml:74
+#: qml/EntryPage.qml:143
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Mark all read"
+msgctxt "@action:button"
+msgid "Mark as Unread"
+msgstr "Atzīmēt kā lasītus"
+
+#: qml/EntryPage.qml:143
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Mark all read"
+msgctxt "@action:button"
+msgid "Mark as Read"
+msgstr "Atzīmēt kā lasītus"
+
+#: qml/EntryPage.qml:151
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove from Favorites"
 msgstr "Izņemt no iecienītajiem"
 
-#: qml/EntryPage.qml:74
+#: qml/EntryPage.qml:151
 #, kde-format
 msgctxt "@action:button"
 msgid "Add to Favorites"
 msgstr "Pievienot iecienītajiem"
 
-#: qml/EntryPage.qml:82
+#: qml/EntryPage.qml:159
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Link"
@@ -424,53 +440,59 @@ msgctxt "@action:button"
 msgid "Add Group…"
 msgstr "Pievienot grupu…"
 
-#: qml/SettingsPage.qml:23
+#: qml/SettingsPage.qml:24
 #, kde-format
 msgctxt "@title"
 msgid "Article List"
 msgstr "Rakstu saraksts"
 
-#: qml/SettingsPage.qml:32
+#: qml/SettingsPage.qml:34
 #, kde-format
 msgid "Delete after:"
 msgstr "Dzēst pēc:"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Never"
 msgstr "Nekad"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Articles"
 msgstr "Raksti"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Days"
 msgstr "Dienas"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Weeks"
 msgstr "Nedēļas"
 
-#: qml/SettingsPage.qml:45
+#: qml/SettingsPage.qml:47
 #, kde-format
 msgid "Months"
 msgstr "Mēneši"
 
-#: qml/SettingsPage.qml:54
+#: qml/SettingsPage.qml:62
+#, kde-format
+msgctxt "@option:check"
+msgid "Show oldest articles first"
+msgstr ""
+
+#: qml/SettingsPage.qml:69
 #, kde-format
 msgid "Article"
 msgstr "Raksts"
 
-#: qml/SettingsPage.qml:61
+#: qml/SettingsPage.qml:76
 #, kde-format
 msgid "Font size:"
 msgstr "Fonta izmērs:"
 
-#: qml/SettingsPage.qml:70
+#: qml/SettingsPage.qml:85
 #, kde-format
 msgid "Use system default"
 msgstr "Izmantot sistēmas noklusējumu"
