@@ -13,6 +13,8 @@ import QtQuick.Controls as Controls
 
 import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.delegates as Delegates
+import org.kde.kirigamiaddons.components as Components
+import org.kde.kirigamiaddons.actions as KirigamiActions
 
 import org.kde.alligator
 
@@ -26,7 +28,8 @@ Kirigami.GlobalDrawer {
     modal: applicationWindow().width < Kirigami.Units.gridUnit * 40
 
     height: applicationWindow().height
-    width: AlligatorSettings.sidebarCollapsed ? Kirigami.Units.iconSizes.medium : Kirigami.Units.gridUnit * 15
+    width: AlligatorSettings.sidebarCollapsed ? Kirigami.Units.iconSizes.medium + Kirigami.Units.mediumSpacing*2 : Kirigami.Units.gridUnit * 15
+
 
     Behavior on width {
         NumberAnimation {
@@ -71,6 +74,7 @@ Kirigami.GlobalDrawer {
         }
 
         ListView {
+            id: listView
             Layout.fillHeight: true
             Layout.fillWidth: true
             Layout.topMargin: Math.round(Kirigami.Units.smallSpacing / 2)
@@ -115,27 +119,52 @@ Kirigami.GlobalDrawer {
                 criteria: ViewSection.FullString
                 delegate: Kirigami.ListSectionHeader {
                     label: section
-                    opacity: AlligatorSettings.sidebarCollapsed ? 0 : 1
-                    width: parent.width
-		    checkable: true
-                    onClicked: {
-                      	pageStack.layers.clear();
-			pageStack.clear();
-                   	pageStack.push(Qt.resolvedUrl("EntryListPage.qml"), {
-			    feed: null,
-                            groupName: section
-			});
-		     	checked = true;
-              		if (root.modal) {
-                       	    root.close();
-                       	}
-		    }
+                    // opacity: AlligatorSettings.sidebarCollapsed ? 0 : 1
 
+                    width: parent.width
+                    checkable: true
+                    onClicked: {
+                        pageStack.layers.clear();
+                        pageStack.clear();
+                        pageStack.push(Qt.resolvedUrl("EntryListPage.qml"), {
+                            feed: null,
+                            groupName: section
+                        });
+                        checked = true;
+                        if (root.modal) {
+                            root.close();
+                        }
+                    }
                     Behavior on opacity {
                         NumberAnimation {
                             easing.type: Easing.InOutQuad
                             duration: Kirigami.Units.shortDuration
                         }
+                    }
+                    function showContextMenu(group) {
+                        const contextMenuComponent = Qt.createComponent("org.kde.alligator", "ContextMenu");
+                        const menu = contextMenuComponent.createObject(applicationWindow().overlay, {
+                            groupName: group
+                        });
+                        menu.popup();
+                    }
+                    TapHandler {
+                        acceptedDevices: PointerDevice.TouchScreen
+                        onLongPressed: showContextMenu(label)
+                    }
+                    TapHandler {
+                        acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad | PointerDevice.Stylus
+                        acceptedButtons: Qt.RightButton
+                        onTapped: showContextMenu(label)
+                    }
+                    Controls.ToolButton {
+                        id: menuButton
+                        icon.name: "overflow-menu"
+                        onClicked: {
+                            showContextMenu(label);
+                        }
+                        opacity: !root.collapsed && (Kirigami.Settings.isMobile || hovered) ? 1  : 0
+                        enabled: opacity == 1
                     }
                 }
             }
@@ -147,14 +176,17 @@ Kirigami.GlobalDrawer {
             }
 
             delegate: Delegates.RoundedItemDelegate {
+<<<<<<< HEAD
                 id: feedDelegate
+=======
+                id: delegate
+>>>>>>> 8a46583 (Move Feed/Group management to context menu)
                 required property Feed feed
 
                 Controls.ButtonGroup.group: pageButtonGroup
-                text: feed.displayName || feed.name
-                icon.name: feed.refreshing ? "view-refresh" : feed.image === "" ? "rss" : Fetcher.image(feed.image)
                 checkable: true
                 onClicked: {
+
                     pageStack.layers.clear();
                     pageStack.clear();
                     pageStack.push(Qt.resolvedUrl("EntryListPage.qml"), {
@@ -163,6 +195,44 @@ Kirigami.GlobalDrawer {
                     checked: true
                     if (root.modal) {
                         root.close();
+                    }
+                }
+                function showContextMenu(feed) {
+                    const contextMenuComponent = Qt.createComponent("org.kde.alligator", "ContextMenu");
+                    const menu = contextMenuComponent.createObject(applicationWindow().overlay, {
+                        feed: feed
+                    });
+                    menu.popup();
+                }
+                TapHandler {
+                    acceptedDevices: PointerDevice.TouchScreen
+                    onLongPressed: showContextMenu(feed)
+                }
+                TapHandler {
+                    acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad | PointerDevice.Stylus
+                    acceptedButtons: Qt.RightButton
+                    onTapped: showContextMenu(feed)
+                }
+                contentItem: RowLayout {
+                    Layout.preferredHeight: implicitHeight + 2*Kirigami.Units.mediumSpacing
+                    Kirigami.Icon {
+                        id: icon
+                        source: feed.refreshing ? "view-refresh" : feed.image === "" ? "rss" : Fetcher.image(feed.image)
+                    }
+                    Controls.Label {
+                        id: label
+                        Layout.fillWidth: true
+                        text: feed.displayName || feed.name
+                        elide: Text.ElideRight
+                    }
+                    Controls.ToolButton {
+                        id: contextMenuButton
+                        icon.name: "overflow-menu"
+                        onClicked: {
+                            showContextMenu(feed);
+                        }
+                        opacity: !root.collapsed && (Kirigami.Settings.isMobile || delegate.hovered) ? 1  : 0
+                        enabled: opacity == 1
                     }
                 }
                 Controls.ToolTip.visible: hovered && AlligatorSettings.sidebarCollapsed
@@ -194,6 +264,21 @@ Kirigami.GlobalDrawer {
 
         Delegates.RoundedItemDelegate {
             Layout.fillWidth: true
+            Layout.bottomMargin: Math.round(Kirigami.Units.smallSpacing / 2)
+            text: AlligatorSettings.sidebarCollapsed ? "" : i18n("Add feed")
+            icon.name: "list-add-symbolic"
+            onClicked: {
+                const dialogComponent = Qt.createComponent("org.kde.alligator", "AddFeedDialog");
+                const dialog = dialogComponent.createObject(root) as Kirigami.PromptDialog;
+                dialog.accepted.connect(()=> {dialog.destroy()})
+                dialog.rejected.connect(()=> {dialog.destroy()})
+                dialog.open();
+            }
+
+        }
+
+        Delegates.RoundedItemDelegate {
+            Layout.fillWidth: true
             Layout.topMargin: Math.round(Kirigami.Units.smallSpacing / 2)
             text: AlligatorSettings.sidebarCollapsed ? "" : i18n("Settings")
             icon.name: "settings-configure"
@@ -201,20 +286,6 @@ Kirigami.GlobalDrawer {
                 pageStack.layers.clear();
                 pageStack.clear();
                 pageStack.push(Qt.resolvedUrl("SettingsPage.qml"));
-                if (root.modal) {
-                    root.close();
-                }
-            }
-        }
-
-        Delegates.RoundedItemDelegate {
-            Layout.fillWidth: true
-            text: AlligatorSettings.sidebarCollapsed ? "" : i18n("Manage Feeds")
-            icon.name: "feed-subscribe"
-            onClicked: {
-                pageStack.layers.clear();
-                pageStack.clear();
-                pageStack.push(root.feedsPage, {});
                 if (root.modal) {
                     root.close();
                 }

@@ -48,33 +48,20 @@ Kirigami.ScrollablePage {
 
     actions: [
         Kirigami.Action {
-            icon.name: "view-refresh"
-            text: i18n("Refresh")
-            onTriggered: page.refreshing = true
-            visible: true
-        },
-        Controls.Action {
-            icon.name: "mail-mark-read-symbolic"
-            text: i18nc("@action:button", "Mark all read")
+            icon.name: "overflow-menu"
             onTriggered: {
-                if (page.feed === null) {
-                    Database.setAllRead(true);
-                } else {
-                    Database.setFeedRead(page.feed.url, true);
+                const groupMenuComponent = Qt.createComponent("org.kde.alligator", "ContextMenu");
+                if (page.feed) {
+                    const menu = groupMenuComponent.createObject(applicationWindow().overlay,
+                    {isEntryList: true, feed: page.feed});
+                    menu.refreshing.connect(() => page.refreshing = true);
+                    menu.popup();
+                } else { // empty group name is just ignored -> all feeds
+                    const menu = groupMenuComponent.createObject(applicationWindow().overlay,
+                    {isEntryList: true, groupName: page.groupName});
+                    menu.refreshing.connect(() => page.refreshing = true);
+                    menu.popup();
                 }
-            }
-        },
-        Kirigami.Action {
-            visible: page.feed !== null
-            icon.name: "help-about-symbolic"
-            text: i18n("Details")
-            onTriggered: {
-                while (pageStack.depth >= 2)
-                    pageStack.pop();
-
-                pageStack.push(Qt.resolvedUrl("FeedDetailsPage.qml"), {
-                    feed: feed
-                });
             }
         }
     ]

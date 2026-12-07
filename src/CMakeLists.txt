@@ -31,6 +31,7 @@ ecm_target_qml_sources(alligator
     SOURCES
     qml/AddFeedDialog.qml
     qml/AlligatorGlobalDrawer.qml
+    qml/ContextMenu.qml
     qml/EditFeedDialog.qml
     qml/EntryListDelegate.qml
     qml/EntryListPage.qml
