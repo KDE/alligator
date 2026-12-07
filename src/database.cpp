@@ -338,6 +338,17 @@ void Database::setFeedRead(const QString &url, bool read)
     Q_EMIT feedReadChanged();
 }
 
+void Database::setGroupRead(const QString &groupName, bool read)
+{
+    QSqlQuery query;
+    query.prepare(QStringLiteral("UPDATE Entries SET read=:read WHERE feed IN (SELECT url FROM Feeds WHERE groupName=:groupName)"));
+    query.bindValue(QStringLiteral(":groupName"), groupName);
+    query.bindValue(QStringLiteral(":read"), read);
+    execute(query);
+
+    Q_EMIT feedReadChanged();
+}
+
 void Database::setAllRead(bool read)
 {
     QSqlQuery query;

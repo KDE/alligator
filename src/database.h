@@ -39,8 +39,10 @@ public:
     Q_INVOKABLE void editFeed(const QString &url, const QString &displayName, const QString &groupName, const QString &newUrl);
     Q_INVOKABLE void setRead(const QString &entryId, bool read);
     Q_INVOKABLE void setFeedRead(const QString &url, bool read);
+    Q_INVOKABLE void setGroupRead(const QString &groupName, bool read);
     Q_INVOKABLE void setAllRead(bool read);
     Q_INVOKABLE void setFavorite(const QString &entryId, bool favorite);
+    Q_INVOKABLE QString defaultGroup();
 
 Q_SIGNALS:
     void feedAdded(const QString &url);
@@ -54,7 +56,6 @@ Q_SIGNALS:
 private:
     bool feedGroupExists(const QString &name);
     void clearFeedGroup(const QString &name);
-    QString defaultGroup();
 
     Database();
     int version();
