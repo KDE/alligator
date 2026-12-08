@@ -5,13 +5,13 @@
 # Thiago Masato Costa Sueto <herzenschein@gmail.com>, 2021.
 # Geraldo Simiao <geraldosimiao@fedoraproject.org>, 2023.
 # SPDX-FileCopyrightText: 2025 Guilherme Marçal Silva <guimarcalsilva@gmail.com>
-# SPDX-FileCopyrightText: 2025 Marcus Gama <marcus.gama@kde.org>
+# SPDX-FileCopyrightText: 2025-2026 Marcus Gama <marcus.gama@kde.org>
 msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 01:03+0000\n"
-"PO-Revision-Date: 2025-11-28 07:22-0300\n"
+"PO-Revision-Date: 2026-12-07 10:33-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.08.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -229,18 +229,16 @@ msgid "Open in Browser"
 msgstr "Abrir no navegador"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgid "Mark as unread"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Unread"
 msgstr "Marcar como não lida"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgid "Mark as unread"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Read"
-msgstr "Marcar como não lida"
+msgstr "Marcar como lida"
 
 #: qml/EntryPage.qml:151
 #, kde-format
@@ -480,7 +478,7 @@ msgstr "Meses"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show oldest articles first"
-msgstr ""
+msgstr "Exibir primeiro as notícias mais antigas"
 
 #: qml/SettingsPage.qml:69
 #, kde-format

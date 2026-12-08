@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 01:03+0000\n"
-"PO-Revision-Date: 2026-11-20 00:02+0100\n"
+"PO-Revision-Date: 2026-12-07 21:23+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -225,20 +225,16 @@ msgid "Open in Browser"
 msgstr "Отваряне в браузъра"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Mark all read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Unread"
-msgstr "Маркиране на всички като прочетени"
+msgstr "Маркиране като непрочетено"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Mark all read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Read"
-msgstr "Маркиране на всички като прочетени"
+msgstr "Маркиране като прочетено"
 
 #: qml/EntryPage.qml:151
 #, kde-format
@@ -478,7 +474,7 @@ msgstr "Месеци"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show oldest articles first"
-msgstr ""
+msgstr "Показване първо най-старите"
 
 #: qml/SettingsPage.qml:69
 #, kde-format

@@ -1,15 +1,15 @@
 # Spanish translations for alligator.po package.
-# Copyright (C) 2020-2025 This file is copyright:
+# Copyright (C) 2020-2026 This file is copyright:
 # This file is distributed under the same license as the alligator package.
 # Automatically generated, 2020.
 #
-# SPDX-FileCopyrightText: 2020, 2021, 2022, 2023, 2024, 2025 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2020-2026 Eloy Cuadra <ecuadra@eloihr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 01:03+0000\n"
-"PO-Revision-Date: 2025-11-28 02:38+0100\n"
+"PO-Revision-Date: 2026-12-07 14:44+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.08.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -227,20 +227,16 @@ msgid "Open in Browser"
 msgstr "Abrir en el navegador"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Mark all read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Unread"
-msgstr "Marcar todo como leído"
+msgstr "Marcar como no leído"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Mark all read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Read"
-msgstr "Marcar todo como leído"
+msgstr "Marcar como leído"
 
 #: qml/EntryPage.qml:151
 #, kde-format
@@ -480,7 +476,7 @@ msgstr "Meses"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show oldest articles first"
-msgstr ""
+msgstr "Mostrar primero los artículos más antiguos"
 
 #: qml/SettingsPage.qml:69
 #, kde-format
