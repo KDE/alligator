@@ -176,11 +176,7 @@ Kirigami.GlobalDrawer {
             }
 
             delegate: Delegates.RoundedItemDelegate {
-<<<<<<< HEAD
                 id: feedDelegate
-=======
-                id: delegate
->>>>>>> 8a46583 (Move Feed/Group management to context menu)
                 required property Feed feed
 
                 Controls.ButtonGroup.group: pageButtonGroup
@@ -231,28 +227,33 @@ Kirigami.GlobalDrawer {
                         onClicked: {
                             showContextMenu(feed);
                         }
-                        opacity: !root.collapsed && (Kirigami.Settings.isMobile || delegate.hovered) ? 1  : 0
+                        opacity: !root.collapsed && (Kirigami.Settings.isMobile || feedDelegate.hovered) ? 1  : 0
                         enabled: opacity == 1
                     }
-                }
-                Controls.ToolTip.visible: hovered && AlligatorSettings.sidebarCollapsed
-                Controls.ToolTip.text: feed.displayName || feed.name
-                Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
-
-                contentItem: RowLayout {
-                    spacing: Kirigami.Units.smallSpacing
-
-                    Delegates.DefaultContentItem {
-                        itemDelegate: feedDelegate
-                        Layout.fillWidth: true
-                    }
-
                     Kirigami.Badge {
                         visible: !AlligatorSettings.sidebarCollapsed && feedDelegate.feed.unreadEntryCount > 0
                         text: feedDelegate.feed.unreadEntryCount
                         Layout.alignment: Qt.AlignVCenter | Qt.AlignRight
                     }
                 }
+                Controls.ToolTip.visible: hovered && AlligatorSettings.sidebarCollapsed
+                Controls.ToolTip.text: feed.displayName || feed.name
+                Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
+
+                // contentItem: RowLayout {
+                //     spacing: Kirigami.Units.smallSpacing
+                //
+                //     Delegates.DefaultContentItem {
+                //         itemDelegate: feedDelegate
+                //         Layout.fillWidth: true
+                //     }
+                //
+                //     Kirigami.Badge {
+                //         visible: !AlligatorSettings.sidebarCollapsed && feedDelegate.feed.unreadEntryCount > 0
+                //         text: feedDelegate.feed.unreadEntryCount
+                //         Layout.alignment: Qt.AlignVCenter | Qt.AlignRight
+                //     }
+                // }
             }
         }
 

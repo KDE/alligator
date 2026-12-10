@@ -47,12 +47,4 @@ Kirigami.ApplicationWindow {
 
         EntryListPage {}
     }
-
-    Component {
-        id: feedList
-
-        FeedListPage {
-            feedsModel: feedsModelId
-        }
-    }
 }

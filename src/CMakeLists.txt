@@ -39,8 +39,6 @@ ecm_target_qml_sources(alligator
     qml/FeedDetailsPage.qml
     qml/FeedGroupDialog.qml
     qml/FeedListDelegate.qml
-    qml/FeedListPage.qml
-    qml/GroupsListPage.qml
     qml/SettingsPage.qml
     qml/Main.qml
 )
