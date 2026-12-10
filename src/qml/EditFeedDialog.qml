@@ -23,22 +23,24 @@ Kirigami.Dialog {
     preferredWidth: Kirigami.Units.gridUnit * 20
 
     onAccepted: {
-        Database.editFeed(feed.url, displayName.text, groupCombo.currentValue);
+        Database.editFeed(feed.url, displayName.text, groupCombo.currentValue, feedUrl.text);
     }
 
     Kirigami.FormLayout {
-        Controls.Label {
-            Layout.fillWidth: true
-            text: root.feed.url
-            Kirigami.FormData.label: i18n("Feed URL:")
-        }
-
         Controls.TextField {
             id: displayName
             Layout.fillWidth: true
 
             text: (root.feed !== null) ? (root.feed.displayName || root.feed.name) : ""
             Kirigami.FormData.label: i18n("Display Name:")
+        }
+
+        Controls.TextField {
+            id: feedUrl
+            Layout.fillWidth: true
+
+            text: root.feed.url
+            Kirigami.FormData.label: i18n("Feed URL:")
         }
 
         Controls.ComboBox {

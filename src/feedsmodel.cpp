@@ -40,16 +40,19 @@ FeedsModel::FeedsModel(QObject *parent)
             }
         });
 
-    connect(&Database::instance(), &Database::feedDetailsUpdated, [this](const QString &url, const QString &displayName, const QString &groupName) {
-        for (size_t i = 0; i < m_feeds.size(); i++) {
-            if (m_feeds[i]->url() == url) {
-                m_feeds[i]->setDisplayName(displayName);
-                m_feeds[i]->setGroupName(groupName);
-                Q_EMIT dataChanged(createIndex(i, 0), createIndex(i, 0));
-                break;
-            }
-        }
-    });
+    connect(&Database::instance(),
+            &Database::feedDetailsUpdated,
+            [this](const QString &url, const QString &displayName, const QString &groupName, const QString &newUrl) {
+                for (size_t i = 0; i < m_feeds.size(); i++) {
+                    if (m_feeds[i]->url() == url) {
+                        m_feeds[i]->setDisplayName(displayName);
+                        m_feeds[i]->setGroupName(groupName);
+                        m_feeds[i]->setUrl(newUrl);
+                        Q_EMIT dataChanged(createIndex(i, 0), createIndex(i, 0));
+                        break;
+                    }
+                }
+            });
 
     connect(&Database::instance(), &Database::feedGroupRemoved, [this](const QString &groupName) {
         for (size_t i = 0; i < m_feeds.size(); i++) {

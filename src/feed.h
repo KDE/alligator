@@ -16,7 +16,7 @@ class Feed : public QObject
     QML_ELEMENT
     QML_UNCREATABLE("")
 
-    Q_PROPERTY(QString url READ url CONSTANT)
+    Q_PROPERTY(QString url READ url WRITE setUrl NOTIFY urlChanged)
     Q_PROPERTY(QString name READ name WRITE setName NOTIFY nameChanged)
     Q_PROPERTY(QString displayName READ displayName WRITE setDisplayName NOTIFY displayNameChanged)
     Q_PROPERTY(QString image READ image WRITE setImage NOTIFY imageChanged)
@@ -73,6 +73,7 @@ public:
     void setRefreshing(bool refreshing);
     void setErrorId(int errorId);
     void setErrorString(const QString &errorString);
+    void setUrl(const QString &url);
 
     Q_INVOKABLE void refresh();
     void remove();
@@ -93,6 +94,7 @@ Q_SIGNALS:
     void unreadEntryCountChanged();
     void errorIdChanged(int errorId);
     void errorStringChanged(const QString &errorString);
+    void urlChanged(const QString &url);
 
     void refreshingChanged(bool refreshing);
 

@@ -279,6 +279,12 @@ void Feed::setErrorString(const QString &errorString)
     Q_EMIT errorStringChanged(m_errorString);
 }
 
+void Feed::setUrl(const QString &url)
+{
+    m_url = url;
+    Q_EMIT urlChanged(m_url);
+}
+
 void Feed::refresh()
 {
     Fetcher::instance().fetch(m_url);

@@ -281,16 +281,27 @@ void Database::addFeedGroup(const QString &name, const QString &description, con
     Q_EMIT feedGroupsUpdated();
 }
 
-void Database::editFeed(const QString &url, const QString &displayName, const QString &groupName)
+void Database::editFeed(const QString &url, const QString &displayName, const QString &groupName, const QString &newUrl)
 {
+    QString updatedUrl = newUrl;
+    if (feedExists(updatedUrl)) {
+        updatedUrl = url;
+    }
+
     QSqlQuery query;
-    query.prepare(QStringLiteral("UPDATE Feeds SET displayName = :displayName, groupName = :groupName WHERE url = :url;"));
+    query.prepare(QStringLiteral("UPDATE Feeds SET displayName = :displayName, groupName = :groupName, url = :newUrl, link = :newUrl WHERE url = :url;"));
     query.bindValue(QStringLiteral(":displayName"), displayName);
     query.bindValue(QStringLiteral(":groupName"), groupName);
     query.bindValue(QStringLiteral(":url"), url);
+    query.bindValue(QStringLiteral(":newUrl"), updatedUrl);
     execute(query);
 
-    Q_EMIT feedDetailsUpdated(url, displayName, groupName);
+    query.prepare(QStringLiteral("UPDATE Entries SET feed = :newUrl WHERE feed = :oldUrl"));
+    query.bindValue(QStringLiteral(":oldUrl"), url);
+    query.bindValue(QStringLiteral(":newUrl"), updatedUrl);
+    execute(query);
+
+    Q_EMIT feedDetailsUpdated(url, displayName, groupName, updatedUrl);
 }
 
 void Database::removeFeedGroup(const QString &name)
