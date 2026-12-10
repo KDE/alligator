@@ -23,12 +23,15 @@ Kirigami.PromptDialog {
 
     Component.onCompleted: {
         standardButton(Kirigami.Dialog.Ok).enabled = Qt.binding(function() { return urlField.acceptableInput && urlField.text.trim() != "" });
+        groupCombo.currentIndex = groupCombo.indexOfValue(Database.defaultGroup());
     }
-
 
     onAccepted: {
         if (urlField.text.trim().length > 0) {
-            Database.addFeed(urlField.text, "", markFeedAsRead.checked);
+            if (newGroup.text) {
+                Database.addFeedGroup(newGroup.text, "", 0);
+            }
+            Database.addFeed(urlField.text, newGroup.text || groupCombo.currentText, markFeedAsRead.checked);
         }
     }
 
@@ -48,6 +51,27 @@ Kirigami.PromptDialog {
         Controls.CheckBox {
             id: markFeedAsRead
             text: i18n("Mark entries as read")
+            checked: false
+        }
+        Controls.ComboBox {
+            id: groupCombo
+            Layout.fillWidth: true
+            enabled: newGroup.text.length > 0 ? false : true
+
+            model: FeedGroupsModel {}
+            textRole: "name"
+            valueRole: "name"
+            Kirigami.FormData.label: i18n("Group:")
+        }
+        Controls.TextField {
+            id: newGroup
+            Layout.fillWidth: true
+            placeholderText: "Add new group"
+        }
+        Controls.CheckBox {
+            id: makeDefault
+            enabled: newGroup.text.length > 0
+            text: i18n("Make default group")
             checked: false
         }
     }

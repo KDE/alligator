@@ -15,7 +15,10 @@ Kirigami.Dialog {
     title: i18n("Edit Feed")
 
     property Feed feed
-    onFeedChanged: groupCombo.currentIndex = (root.feed !== null) ? groupCombo.indexOfValue(root.feed.groupName) : groupCombo.indexOfValue("")
+    onFeedChanged: groupCombo.currentIndex = (feed !== null) ? groupCombo.indexOfValue(feed.groupName) : groupCombo.indexOfValue("")
+    Component.onCompleted: {
+        groupCombo.currentIndex = (feed !== null) ? groupCombo.indexOfValue(feed.groupName) : groupCombo.indexOfValue("")
+    }
 
     standardButtons: Kirigami.Dialog.Ok | Kirigami.Dialog.Cancel
     padding: Kirigami.Units.largeSpacing
@@ -23,8 +26,12 @@ Kirigami.Dialog {
     preferredWidth: Kirigami.Units.gridUnit * 20
 
     onAccepted: {
-        Database.editFeed(feed.url, displayName.text, groupCombo.currentValue, feedUrl.text);
+        if (newGroup.text) {
+            Database.addFeedGroup(newGroup.text, "", 0);
+        }
+        Database.editFeed(feed.url, displayName.text, newGroup.text || groupCombo.currentValue, feedUrl.text);
     }
+
 
     Kirigami.FormLayout {
         Controls.TextField {
@@ -46,11 +53,23 @@ Kirigami.Dialog {
         Controls.ComboBox {
             id: groupCombo
             Layout.fillWidth: true
+            enabled: newGroup.text.length > 0 ? false : true
 
             model: FeedGroupsModel {}
             textRole: "name"
             valueRole: "name"
             Kirigami.FormData.label: i18n("Group:")
+        }
+        Controls.TextField {
+            id: newGroup
+            Layout.fillWidth: true
+            placeholderText: "Add new group"
+        }
+        Controls.CheckBox {
+            id: makeDefault
+            enabled: newGroup.text.length > 0
+            text: i18n("Make default group")
+            checked: false
         }
     }
 }
