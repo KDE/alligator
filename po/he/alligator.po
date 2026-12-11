@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:03+0000\n"
+"POT-Creation-Date: 2026-12-11 01:04+0000\n"
 "PO-Revision-Date: 2026-03-20 08:13+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -28,12 +28,12 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "kde-l10n-he@kde.org"
 
-#: database.cpp:84 database.cpp:378
+#: database.cpp:84 database.cpp:389
 #, kde-format
 msgid "Default"
 msgstr "ברירת מחדל"
 
-#: database.cpp:85 database.cpp:379
+#: database.cpp:85 database.cpp:390
 #, kde-format
 msgid "Default Feed Group"
 msgstr "קבוצת ערוצי עדכונים כברירת מחדל"
@@ -128,17 +128,17 @@ msgstr "על אודות"
 msgid "Edit Feed"
 msgstr "עריכת ערוץ עדכונים"
 
-#: qml/EditFeedDialog.qml:33
-#, kde-format
-msgid "Feed URL:"
-msgstr "כתובת ערוץ:"
-
-#: qml/EditFeedDialog.qml:41
+#: qml/EditFeedDialog.qml:35
 #, kde-format
 msgid "Display Name:"
 msgstr "שם תצוגה:"
 
-#: qml/EditFeedDialog.qml:51
+#: qml/EditFeedDialog.qml:43
+#, kde-format
+msgid "Feed URL:"
+msgstr "כתובת ערוץ:"
+
+#: qml/EditFeedDialog.qml:53
 #, kde-format
 msgid "Group:"
 msgstr "קבוצה:"

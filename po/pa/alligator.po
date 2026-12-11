@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:03+0000\n"
+"POT-Creation-Date: 2026-12-11 01:04+0000\n"
 "PO-Revision-Date: 2024-02-11 11:46-0600\n"
 "Last-Translator: A S Alam <aalam@punlinux.org>\n"
 "Language-Team: Punjabi <kde-i18n-doc@kde.org>\n"
@@ -27,12 +27,12 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "aalam@punlinux.org"
 
-#: database.cpp:84 database.cpp:378
+#: database.cpp:84 database.cpp:389
 #, kde-format
 msgid "Default"
 msgstr "ਮੂਲ"
 
-#: database.cpp:85 database.cpp:379
+#: database.cpp:85 database.cpp:390
 #, kde-format
 msgid "Default Feed Group"
 msgstr "ਮੂਲ ਫੀਡ ਗਰੁੱਪ"
@@ -129,18 +129,18 @@ msgstr "ਇਸ ਬਾਰੇ"
 msgid "Edit Feed"
 msgstr "ਫੀਡ ਸੋਧੋ"
 
-#: qml/EditFeedDialog.qml:33
+#: qml/EditFeedDialog.qml:35
+#, kde-format
+msgid "Display Name:"
+msgstr "ਦਿਖਾਉਣ ਵਾਲਾ ਨਾਂ:"
+
+#: qml/EditFeedDialog.qml:43
 #, fuzzy, kde-format
 #| msgid "feed URL"
 msgid "Feed URL:"
 msgstr "ਫੀਡ URL"
 
-#: qml/EditFeedDialog.qml:41
-#, kde-format
-msgid "Display Name:"
-msgstr "ਦਿਖਾਉਣ ਵਾਲਾ ਨਾਂ:"
-
-#: qml/EditFeedDialog.qml:51
+#: qml/EditFeedDialog.qml:53
 #, kde-format
 msgid "Group:"
 msgstr "ਗਰੁੱਪ:"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:03+0000\n"
+"POT-Creation-Date: 2026-12-11 01:04+0000\n"
 "PO-Revision-Date: 2026-01-19 21:54+0100\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -27,12 +27,12 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "stefan.asserhall@gmail.com"
 
-#: database.cpp:84 database.cpp:378
+#: database.cpp:84 database.cpp:389
 #, kde-format
 msgid "Default"
 msgstr "Förval"
 
-#: database.cpp:85 database.cpp:379
+#: database.cpp:85 database.cpp:390
 #, kde-format
 msgid "Default Feed Group"
 msgstr "Förvald kanalgrupp"
@@ -127,17 +127,17 @@ msgstr "Om"
 msgid "Edit Feed"
 msgstr "Redigera kanal"
 
-#: qml/EditFeedDialog.qml:33
-#, kde-format
-msgid "Feed URL:"
-msgstr "Kanalens webbadress:"
-
-#: qml/EditFeedDialog.qml:41
+#: qml/EditFeedDialog.qml:35
 #, kde-format
 msgid "Display Name:"
 msgstr "Namn som visas:"
 
-#: qml/EditFeedDialog.qml:51
+#: qml/EditFeedDialog.qml:43
+#, kde-format
+msgid "Feed URL:"
+msgstr "Kanalens webbadress:"
+
+#: qml/EditFeedDialog.qml:53
 #, kde-format
 msgid "Group:"
 msgstr "Grupp:"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:03+0000\n"
+"POT-Creation-Date: 2026-12-11 01:04+0000\n"
 "PO-Revision-Date: 2026-12-08 01:04+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -28,12 +28,12 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "vit@pelcak.org,libor.filipek@gmail.com"
 
-#: database.cpp:84 database.cpp:378
+#: database.cpp:84 database.cpp:389
 #, kde-format
 msgid "Default"
 msgstr "Výchozí"
 
-#: database.cpp:85 database.cpp:379
+#: database.cpp:85 database.cpp:390
 #, kde-format
 msgid "Default Feed Group"
 msgstr "Výchozí skupina kanálů"
@@ -128,17 +128,17 @@ msgstr "O aplikaci"
 msgid "Edit Feed"
 msgstr "Upravit kanál"
 
-#: qml/EditFeedDialog.qml:33
-#, kde-format
-msgid "Feed URL:"
-msgstr "URL kanálu:"
-
-#: qml/EditFeedDialog.qml:41
+#: qml/EditFeedDialog.qml:35
 #, kde-format
 msgid "Display Name:"
 msgstr "Zobrazované jméno:"
 
-#: qml/EditFeedDialog.qml:51
+#: qml/EditFeedDialog.qml:43
+#, kde-format
+msgid "Feed URL:"
+msgstr "URL kanálu:"
+
+#: qml/EditFeedDialog.qml:53
 #, kde-format
 msgid "Group:"
 msgstr "Skupina:"

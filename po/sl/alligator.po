@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:03+0000\n"
+"POT-Creation-Date: 2026-12-11 01:04+0000\n"
 "PO-Revision-Date: 2026-12-07 09:40+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -28,12 +28,12 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "matjaz.jeran@amis.net"
 
-#: database.cpp:84 database.cpp:378
+#: database.cpp:84 database.cpp:389
 #, kde-format
 msgid "Default"
 msgstr "Privzeto"
 
-#: database.cpp:85 database.cpp:379
+#: database.cpp:85 database.cpp:390
 #, kde-format
 msgid "Default Feed Group"
 msgstr "Privzeta grupa virov"
@@ -128,17 +128,17 @@ msgstr "O programu"
 msgid "Edit Feed"
 msgstr "Uredi vire"
 
-#: qml/EditFeedDialog.qml:33
-#, kde-format
-msgid "Feed URL:"
-msgstr "URL vira:"
-
-#: qml/EditFeedDialog.qml:41
+#: qml/EditFeedDialog.qml:35
 #, kde-format
 msgid "Display Name:"
 msgstr "Prikaži ime:"
 
-#: qml/EditFeedDialog.qml:51
+#: qml/EditFeedDialog.qml:43
+#, kde-format
+msgid "Feed URL:"
+msgstr "URL vira:"
+
+#: qml/EditFeedDialog.qml:53
 #, kde-format
 msgid "Group:"
 msgstr "Grupa:"

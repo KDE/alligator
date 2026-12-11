@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:03+0000\n"
-"PO-Revision-Date: 2025-12-20 21:26+0200\n"
+"POT-Creation-Date: 2026-12-11 01:04+0000\n"
+"PO-Revision-Date: 2026-12-11 01:12+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
 "Language: lt\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -29,12 +29,12 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "<>"
 
-#: database.cpp:84 database.cpp:378
+#: database.cpp:84 database.cpp:389
 #, kde-format
 msgid "Default"
 msgstr "Numatytoji"
 
-#: database.cpp:85 database.cpp:379
+#: database.cpp:85 database.cpp:390
 #, kde-format
 msgid "Default Feed Group"
 msgstr "Numatytoji kanalų grupė"
@@ -129,17 +129,17 @@ msgstr "Apie"
 msgid "Edit Feed"
 msgstr "Taisyti kanalą"
 
-#: qml/EditFeedDialog.qml:33
-#, kde-format
-msgid "Feed URL:"
-msgstr "Kanalo URL:"
-
-#: qml/EditFeedDialog.qml:41
+#: qml/EditFeedDialog.qml:35
 #, kde-format
 msgid "Display Name:"
 msgstr "Atvaizduojamas pavadinimas:"
 
-#: qml/EditFeedDialog.qml:51
+#: qml/EditFeedDialog.qml:43
+#, kde-format
+msgid "Feed URL:"
+msgstr "Kanalo URL:"
+
+#: qml/EditFeedDialog.qml:53
 #, kde-format
 msgid "Group:"
 msgstr "Grupė:"
@@ -227,20 +227,16 @@ msgid "Open in Browser"
 msgstr "Atverti naršyklėje"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Mark all read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Unread"
-msgstr "Žymėti visus kaip skaitytus"
+msgstr "Žymėti kaip neskaitytą"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Mark all read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Read"
-msgstr "Žymėti visus kaip skaitytus"
+msgstr "Žymėti kaip skaitytą"
 
 #: qml/EntryPage.qml:151
 #, kde-format
@@ -482,7 +478,7 @@ msgstr "Mėnesių"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show oldest articles first"
-msgstr ""
+msgstr "Pirmiausiai, rodyti seniausius straipsnius"
 
 #: qml/SettingsPage.qml:69
 #, kde-format

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:03+0000\n"
+"POT-Creation-Date: 2026-12-11 01:04+0000\n"
 "PO-Revision-Date: 2024-11-23 12:08+0000\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -27,12 +27,12 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "steve.allewell@gmail.com"
 
-#: database.cpp:84 database.cpp:378
+#: database.cpp:84 database.cpp:389
 #, kde-format
 msgid "Default"
 msgstr "Default"
 
-#: database.cpp:85 database.cpp:379
+#: database.cpp:85 database.cpp:390
 #, kde-format
 msgid "Default Feed Group"
 msgstr "Default Feed Group"
@@ -128,18 +128,18 @@ msgstr "About"
 msgid "Edit Feed"
 msgstr "Edit Feed"
 
-#: qml/EditFeedDialog.qml:33
+#: qml/EditFeedDialog.qml:35
+#, kde-format
+msgid "Display Name:"
+msgstr "Display Name:"
+
+#: qml/EditFeedDialog.qml:43
 #, fuzzy, kde-format
 #| msgid "feed URL"
 msgid "Feed URL:"
 msgstr "feed URL"
 
-#: qml/EditFeedDialog.qml:41
-#, kde-format
-msgid "Display Name:"
-msgstr "Display Name:"
-
-#: qml/EditFeedDialog.qml:51
+#: qml/EditFeedDialog.qml:53
 #, kde-format
 msgid "Group:"
 msgstr "Group:"
