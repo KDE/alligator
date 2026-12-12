@@ -179,10 +179,12 @@ Kirigami.GlobalDrawer {
                 id: feedDelegate
                 required property Feed feed
 
+                text: feed.displayName || feed.name
+                icon.name: feed.refreshing ? "view-refresh" : feed.image === "" ? "rss" : Fetcher.image(feed.image)
+
                 Controls.ButtonGroup.group: pageButtonGroup
                 checkable: true
                 onClicked: {
-
                     pageStack.layers.clear();
                     pageStack.clear();
                     pageStack.push(Qt.resolvedUrl("EntryListPage.qml"), {
@@ -209,17 +211,23 @@ Kirigami.GlobalDrawer {
                     acceptedButtons: Qt.RightButton
                     onTapped: showContextMenu(feed)
                 }
+
+                Controls.ToolTip.visible: hovered && AlligatorSettings.sidebarCollapsed
+                Controls.ToolTip.text: feed.displayName || feed.name
+                Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
+
                 contentItem: RowLayout {
-                    Layout.preferredHeight: implicitHeight + 2*Kirigami.Units.mediumSpacing
-                    Kirigami.Icon {
-                        id: icon
-                        source: feed.refreshing ? "view-refresh" : feed.image === "" ? "rss" : Fetcher.image(feed.image)
-                    }
-                    Controls.Label {
-                        id: label
+                    spacing: Kirigami.Units.smallSpacing
+
+                    Delegates.DefaultContentItem {
+                        itemDelegate: feedDelegate
                         Layout.fillWidth: true
-                        text: feed.displayName || feed.name
-                        elide: Text.ElideRight
+                    }
+
+                    Kirigami.Badge {
+                        visible: !AlligatorSettings.sidebarCollapsed && feedDelegate.feed.unreadEntryCount > 0
+                        text: feedDelegate.feed.unreadEntryCount
+                        Layout.alignment: Qt.AlignVCenter | Qt.AlignRight
                     }
                     Controls.ToolButton {
                         id: contextMenuButton
@@ -230,30 +238,7 @@ Kirigami.GlobalDrawer {
                         opacity: !root.collapsed && (Kirigami.Settings.isMobile || feedDelegate.hovered) ? 1  : 0
                         enabled: opacity == 1
                     }
-                    Kirigami.Badge {
-                        visible: !AlligatorSettings.sidebarCollapsed && feedDelegate.feed.unreadEntryCount > 0
-                        text: feedDelegate.feed.unreadEntryCount
-                        Layout.alignment: Qt.AlignVCenter | Qt.AlignRight
-                    }
                 }
-                Controls.ToolTip.visible: hovered && AlligatorSettings.sidebarCollapsed
-                Controls.ToolTip.text: feed.displayName || feed.name
-                Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
-
-                // contentItem: RowLayout {
-                //     spacing: Kirigami.Units.smallSpacing
-                //
-                //     Delegates.DefaultContentItem {
-                //         itemDelegate: feedDelegate
-                //         Layout.fillWidth: true
-                //     }
-                //
-                //     Kirigami.Badge {
-                //         visible: !AlligatorSettings.sidebarCollapsed && feedDelegate.feed.unreadEntryCount > 0
-                //         text: feedDelegate.feed.unreadEntryCount
-                //         Layout.alignment: Qt.AlignVCenter | Qt.AlignRight
-                //     }
-                // }
             }
         }
 
