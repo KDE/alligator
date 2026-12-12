@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:04+0000\n"
+"POT-Creation-Date: 2026-12-12 01:03+0000\n"
 "PO-Revision-Date: 2026-01-05 15:37+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -149,73 +149,73 @@ msgctxt "by <author(s)>"
 msgid "by"
 msgstr "tekijältä"
 
-#: qml/EntryListPage.qml:49
+#: qml/EntryListPage.qml:52
 #, kde-format
 msgid "Refresh"
 msgstr "Virkistä"
 
-#: qml/EntryListPage.qml:55
+#: qml/EntryListPage.qml:58
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark all read"
 msgstr "Merkitse kaikki luetuiksi"
 
-#: qml/EntryListPage.qml:67
+#: qml/EntryListPage.qml:70
 #, kde-format
 msgid "Details"
 msgstr "Tiedot"
 
-#: qml/EntryListPage.qml:90
+#: qml/EntryListPage.qml:93
 #, kde-format
 msgid "Expand sidebar"
 msgstr "Laajenna sivupaneeli"
 
-#: qml/EntryListPage.qml:90
+#: qml/EntryListPage.qml:93
 #, kde-format
 msgid "Collapse sidebar"
 msgstr "Supista sivupaneeli"
 
-#: qml/EntryListPage.qml:101
+#: qml/EntryListPage.qml:104
 #, kde-format
 msgid "All Entries"
 msgstr "Kaikki kohteet"
 
-#: qml/EntryListPage.qml:112
+#: qml/EntryListPage.qml:115
 #, kde-format
 msgid "Error"
 msgstr "Virhe"
 
-#: qml/EntryListPage.qml:113 qml/EntryListPage.qml:136
+#: qml/EntryListPage.qml:116 qml/EntryListPage.qml:139
 #, kde-format
 msgid "Error (%1): %2"
 msgstr "Virhe (%1): %2"
 
-#: qml/EntryListPage.qml:129
+#: qml/EntryListPage.qml:132
 #, kde-format
 msgid "No unread entries available"
 msgstr "Ei kohteita lukematta"
 
-#: qml/EntryListPage.qml:131
+#: qml/EntryListPage.qml:134
 #, kde-format
 msgid "No favorite entries available"
 msgstr "Ei suosikkikohteita tarjolla"
 
-#: qml/EntryListPage.qml:133
+#: qml/EntryListPage.qml:136
 #, kde-format
 msgid "No entries available"
 msgstr "Ei kohteita saatavilla"
 
-#: qml/EntryListPage.qml:169
+#: qml/EntryListPage.qml:172
 #, kde-format
 msgid "All"
 msgstr "Kaikki"
 
-#: qml/EntryListPage.qml:178
+#: qml/EntryListPage.qml:181
 #, kde-format
 msgid "Unread"
 msgstr "Lukematta"
 
-#: qml/EntryListPage.qml:187
+#: qml/EntryListPage.qml:190
 #, kde-format
 msgid "Favorites"
 msgstr "Suosikit"

@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:04+0000\n"
-"PO-Revision-Date: 2026-11-19 17:02+0100\n"
+"POT-Creation-Date: 2026-12-12 01:03+0000\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -148,73 +148,73 @@ msgctxt "by <author(s)>"
 msgid "by"
 msgstr "од"
 
-#: qml/EntryListPage.qml:49
+#: qml/EntryListPage.qml:52
 #, kde-format
 msgid "Refresh"
 msgstr "Освјежи"
 
-#: qml/EntryListPage.qml:55
+#: qml/EntryListPage.qml:58
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark all read"
 msgstr "Означи све као прочитано"
 
-#: qml/EntryListPage.qml:67
+#: qml/EntryListPage.qml:70
 #, kde-format
 msgid "Details"
 msgstr "Детаљи"
 
-#: qml/EntryListPage.qml:90
+#: qml/EntryListPage.qml:93
 #, kde-format
 msgid "Expand sidebar"
 msgstr "Рашири бочну траку"
 
-#: qml/EntryListPage.qml:90
+#: qml/EntryListPage.qml:93
 #, kde-format
 msgid "Collapse sidebar"
 msgstr "Сажми бочну траку"
 
-#: qml/EntryListPage.qml:101
+#: qml/EntryListPage.qml:104
 #, kde-format
 msgid "All Entries"
 msgstr "Сви уноси"
 
-#: qml/EntryListPage.qml:112
+#: qml/EntryListPage.qml:115
 #, kde-format
 msgid "Error"
 msgstr "Грешка"
 
-#: qml/EntryListPage.qml:113 qml/EntryListPage.qml:136
+#: qml/EntryListPage.qml:116 qml/EntryListPage.qml:139
 #, kde-format
 msgid "Error (%1): %2"
 msgstr "Грешка (%1): %2"
 
-#: qml/EntryListPage.qml:129
+#: qml/EntryListPage.qml:132
 #, kde-format
 msgid "No unread entries available"
 msgstr "Нема непрочитаних уноса"
 
-#: qml/EntryListPage.qml:131
+#: qml/EntryListPage.qml:134
 #, kde-format
 msgid "No favorite entries available"
 msgstr "Нема омиљених уноса"
 
-#: qml/EntryListPage.qml:133
+#: qml/EntryListPage.qml:136
 #, kde-format
 msgid "No entries available"
 msgstr "Нема уноса"
 
-#: qml/EntryListPage.qml:169
+#: qml/EntryListPage.qml:172
 #, kde-format
 msgid "All"
 msgstr "Све"
 
-#: qml/EntryListPage.qml:178
+#: qml/EntryListPage.qml:181
 #, kde-format
 msgid "Unread"
 msgstr "Непрочитано"
 
-#: qml/EntryListPage.qml:187
+#: qml/EntryListPage.qml:190
 #, kde-format
 msgid "Favorites"
 msgstr "Омиљено"
@@ -225,20 +225,16 @@ msgid "Open in Browser"
 msgstr "Отвори у прегледачу"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Mark all read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Unread"
-msgstr "Означи све као прочитано"
+msgstr "Означи као непрочитано"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Mark all read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Read"
-msgstr "Означи све као прочитано"
+msgstr "Означи као прочитано"
 
 #: qml/EntryPage.qml:151
 #, kde-format
@@ -480,7 +476,7 @@ msgstr "мјесеци"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show oldest articles first"
-msgstr ""
+msgstr "Прикажи прво најстарије чланке"
 
 #: qml/SettingsPage.qml:69
 #, kde-format

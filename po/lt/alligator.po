@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:04+0000\n"
+"POT-Creation-Date: 2026-12-12 01:03+0000\n"
 "PO-Revision-Date: 2026-12-11 01:12+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -150,73 +150,73 @@ msgctxt "by <author(s)>"
 msgid "by"
 msgstr "parašė"
 
-#: qml/EntryListPage.qml:49
+#: qml/EntryListPage.qml:52
 #, kde-format
 msgid "Refresh"
 msgstr "Įkelti iš naujo"
 
-#: qml/EntryListPage.qml:55
+#: qml/EntryListPage.qml:58
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark all read"
 msgstr "Žymėti visus kaip skaitytus"
 
-#: qml/EntryListPage.qml:67
+#: qml/EntryListPage.qml:70
 #, kde-format
 msgid "Details"
 msgstr "Išsamiau"
 
-#: qml/EntryListPage.qml:90
+#: qml/EntryListPage.qml:93
 #, kde-format
 msgid "Expand sidebar"
 msgstr "Išskleisti šoninę juostą"
 
-#: qml/EntryListPage.qml:90
+#: qml/EntryListPage.qml:93
 #, kde-format
 msgid "Collapse sidebar"
 msgstr "Suskleisti šoninę juostą"
 
-#: qml/EntryListPage.qml:101
+#: qml/EntryListPage.qml:104
 #, kde-format
 msgid "All Entries"
 msgstr "Visi įrašai"
 
-#: qml/EntryListPage.qml:112
+#: qml/EntryListPage.qml:115
 #, kde-format
 msgid "Error"
 msgstr "Klaida"
 
-#: qml/EntryListPage.qml:113 qml/EntryListPage.qml:136
+#: qml/EntryListPage.qml:116 qml/EntryListPage.qml:139
 #, kde-format
 msgid "Error (%1): %2"
 msgstr "Klaida (%1): %2"
 
-#: qml/EntryListPage.qml:129
+#: qml/EntryListPage.qml:132
 #, kde-format
 msgid "No unread entries available"
 msgstr "Nėra neskaitytų įrašų"
 
-#: qml/EntryListPage.qml:131
+#: qml/EntryListPage.qml:134
 #, kde-format
 msgid "No favorite entries available"
 msgstr "Nėra mėgstamų įrašų"
 
-#: qml/EntryListPage.qml:133
+#: qml/EntryListPage.qml:136
 #, kde-format
 msgid "No entries available"
 msgstr "Nėra jokių įrašų"
 
-#: qml/EntryListPage.qml:169
+#: qml/EntryListPage.qml:172
 #, kde-format
 msgid "All"
 msgstr "Visi"
 
-#: qml/EntryListPage.qml:178
+#: qml/EntryListPage.qml:181
 #, kde-format
 msgid "Unread"
 msgstr "Neskaityti"
 
-#: qml/EntryListPage.qml:187
+#: qml/EntryListPage.qml:190
 #, kde-format
 msgid "Favorites"
 msgstr "Mėgstami"

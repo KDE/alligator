@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:04+0000\n"
+"POT-Creation-Date: 2026-12-12 01:03+0000\n"
 "PO-Revision-Date: 2026-12-08 17:36+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -150,73 +150,73 @@ msgctxt "by <author(s)>"
 msgid "by"
 msgstr "yazar:"
 
-#: qml/EntryListPage.qml:49
+#: qml/EntryListPage.qml:52
 #, kde-format
 msgid "Refresh"
 msgstr "Yenile"
 
-#: qml/EntryListPage.qml:55
+#: qml/EntryListPage.qml:58
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark all read"
 msgstr "Tümünü Okundu Olarak İmle"
 
-#: qml/EntryListPage.qml:67
+#: qml/EntryListPage.qml:70
 #, kde-format
 msgid "Details"
 msgstr "Ayrıntılar"
 
-#: qml/EntryListPage.qml:90
+#: qml/EntryListPage.qml:93
 #, kde-format
 msgid "Expand sidebar"
 msgstr "Kenar çubuğunu genişlet"
 
-#: qml/EntryListPage.qml:90
+#: qml/EntryListPage.qml:93
 #, kde-format
 msgid "Collapse sidebar"
 msgstr "Kenar çubuğunu daralt"
 
-#: qml/EntryListPage.qml:101
+#: qml/EntryListPage.qml:104
 #, kde-format
 msgid "All Entries"
 msgstr "Tüm Girdiler"
 
-#: qml/EntryListPage.qml:112
+#: qml/EntryListPage.qml:115
 #, kde-format
 msgid "Error"
 msgstr "Hata"
 
-#: qml/EntryListPage.qml:113 qml/EntryListPage.qml:136
+#: qml/EntryListPage.qml:116 qml/EntryListPage.qml:139
 #, kde-format
 msgid "Error (%1): %2"
 msgstr "Hata (%1): %2"
 
-#: qml/EntryListPage.qml:129
+#: qml/EntryListPage.qml:132
 #, kde-format
 msgid "No unread entries available"
 msgstr "Okunmamış girdi yok"
 
-#: qml/EntryListPage.qml:131
+#: qml/EntryListPage.qml:134
 #, kde-format
 msgid "No favorite entries available"
 msgstr "Sık kullanılan girdisi yok"
 
-#: qml/EntryListPage.qml:133
+#: qml/EntryListPage.qml:136
 #, kde-format
 msgid "No entries available"
 msgstr "Kullanılabilir girdi yok"
 
-#: qml/EntryListPage.qml:169
+#: qml/EntryListPage.qml:172
 #, kde-format
 msgid "All"
 msgstr "Tümü"
 
-#: qml/EntryListPage.qml:178
+#: qml/EntryListPage.qml:181
 #, kde-format
 msgid "Unread"
 msgstr "Okunmamış"
 
-#: qml/EntryListPage.qml:187
+#: qml/EntryListPage.qml:190
 #, kde-format
 msgid "Favorites"
 msgstr "Sık Kullanılanlar"

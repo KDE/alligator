@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:04+0000\n"
+"POT-Creation-Date: 2026-12-12 01:03+0000\n"
 "PO-Revision-Date: 2026-12-07 10:33-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -152,73 +152,73 @@ msgctxt "by <author(s)>"
 msgid "by"
 msgstr "por"
 
-#: qml/EntryListPage.qml:49
+#: qml/EntryListPage.qml:52
 #, kde-format
 msgid "Refresh"
 msgstr "Atualizar"
 
-#: qml/EntryListPage.qml:55
+#: qml/EntryListPage.qml:58
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark all read"
 msgstr "Marcar todas como lidas"
 
-#: qml/EntryListPage.qml:67
+#: qml/EntryListPage.qml:70
 #, kde-format
 msgid "Details"
 msgstr "Detalhes"
 
-#: qml/EntryListPage.qml:90
+#: qml/EntryListPage.qml:93
 #, kde-format
 msgid "Expand sidebar"
 msgstr "Expandir barra lateral"
 
-#: qml/EntryListPage.qml:90
+#: qml/EntryListPage.qml:93
 #, kde-format
 msgid "Collapse sidebar"
 msgstr "Recolher barra lateral"
 
-#: qml/EntryListPage.qml:101
+#: qml/EntryListPage.qml:104
 #, kde-format
 msgid "All Entries"
 msgstr "Todas as entradas"
 
-#: qml/EntryListPage.qml:112
+#: qml/EntryListPage.qml:115
 #, kde-format
 msgid "Error"
 msgstr "Erro"
 
-#: qml/EntryListPage.qml:113 qml/EntryListPage.qml:136
+#: qml/EntryListPage.qml:116 qml/EntryListPage.qml:139
 #, kde-format
 msgid "Error (%1): %2"
 msgstr "Erro (%1): %2"
 
-#: qml/EntryListPage.qml:129
+#: qml/EntryListPage.qml:132
 #, kde-format
 msgid "No unread entries available"
 msgstr "Nenhuma entrada não lida disponível"
 
-#: qml/EntryListPage.qml:131
+#: qml/EntryListPage.qml:134
 #, kde-format
 msgid "No favorite entries available"
 msgstr "Nenhuma entrada favorita disponível"
 
-#: qml/EntryListPage.qml:133
+#: qml/EntryListPage.qml:136
 #, kde-format
 msgid "No entries available"
 msgstr "Nenhuma entrada disponível"
 
-#: qml/EntryListPage.qml:169
+#: qml/EntryListPage.qml:172
 #, kde-format
 msgid "All"
 msgstr "Todos"
 
-#: qml/EntryListPage.qml:178
+#: qml/EntryListPage.qml:181
 #, kde-format
 msgid "Unread"
 msgstr "Não lida"
 
-#: qml/EntryListPage.qml:187
+#: qml/EntryListPage.qml:190
 #, kde-format
 msgid "Favorites"
 msgstr "Favoritos"
