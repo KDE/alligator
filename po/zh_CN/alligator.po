@@ -225,20 +225,16 @@ msgid "Open in Browser"
 msgstr "在浏览器中打开"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Mark all read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Unread"
-msgstr "全部标记为已读"
+msgstr ""
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Mark all read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Read"
-msgstr "全部标记为已读"
+msgstr ""
 
 #: qml/EntryPage.qml:151
 #, kde-format

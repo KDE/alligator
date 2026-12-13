@@ -224,20 +224,16 @@ msgid "Open in Browser"
 msgstr "Otvoriť v prehliadači"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Mark all read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Unread"
-msgstr "Označiť položky ako prečítané"
+msgstr "Súkromné adresy"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Mark all read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Read"
-msgstr "Označiť položky ako prečítané"
+msgstr "Súkromné adresy"
 
 #: qml/EntryPage.qml:151
 #, kde-format
@@ -478,7 +474,7 @@ msgstr "Mesiace"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show oldest articles first"
-msgstr ""
+msgstr "Zobraziť najstaršie články ako prvé"
 
 #: qml/SettingsPage.qml:69
 #, kde-format
