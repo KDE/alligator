@@ -50,6 +50,7 @@
   <name xml:lang="tr">Aligatör</name>
   <name xml:lang="ug">تىمساھ</name>
   <name xml:lang="uk">Alligator</name>
+  <name xml:lang="uz">Alligator</name>
   <name xml:lang="zh-CN">Alligator</name>
   <name xml:lang="zh-TW">Alligator</name>
   <summary>RSS feed reader</summary>
@@ -91,6 +92,7 @@
   <summary xml:lang="tr">RSS Beslemesi Okuyucusu</summary>
   <summary xml:lang="ug">RSS مەنبە ئوقۇغۇچ</summary>
   <summary xml:lang="uk">Програма для читання подач RSS</summary>
+  <summary xml:lang="uz">RSS lenta öquvçisi</summary>
   <summary xml:lang="zh-CN">RSS 订阅源阅读器</summary>
   <summary xml:lang="zh-TW">RSS Feed 閱讀器</summary>
   <metadata_license>CC0-1.0</metadata_license>
@@ -142,6 +144,7 @@
     <p xml:lang="sv">Alligator är en konvergent, plattformsoberoende kanalläsare som stöder RSS/Atom-standardkanaler</p>
     <p xml:lang="tr">Aligatör, standart RSS/Atom beslemelerini destekleyen; yakınsak, çapraz platform bir besleme okuyucusudur.</p>
     <p xml:lang="uk">Alligator — гнучка, багатоплатформова програма для читання подач з підтримкою стандартів RSS/Atom</p>
+    <p xml:lang="uz">Alligator — standart RSS/Atom lentalarini qöllab-quvvatlaydigan konvergent, kross-platformali lenta öquvçisi</p>
     <p xml:lang="zh-CN">Alligator 是一款融合型、跨平台的订阅源阅读器，支持标准的 RSS/Atom 订阅源。</p>
     <p xml:lang="zh-TW">Alligator 是一個跨平台、響應式的 feed 閱讀器，支援標準的 RSS/Atom 訂閱來源</p>
   </description>
@@ -198,6 +201,7 @@
       <caption xml:lang="sv">Alligator kanallista på skrivbordet</caption>
       <caption xml:lang="tr">Masaüstünde Aligatör besleme listesi</caption>
       <caption xml:lang="uk">Список подач Alligator на стільниці</caption>
+      <caption xml:lang="uz">Iş stolidagi Alligator lenta röyxati</caption>
       <caption xml:lang="zh-CN">桌面上的 Alligator 新闻源列表</caption>
       <caption xml:lang="zh-TW">桌面上的 Alligator feed 列表</caption>
       <image>https://cdn.kde.org/screenshots/alligator/alligator-desktop.png</image>
@@ -244,6 +248,7 @@
       <caption xml:lang="sv">Alligator på en telefon</caption>
       <caption xml:lang="tr">Telefonda Aligatör</caption>
       <caption xml:lang="uk">Alligator на телефоні</caption>
+      <caption xml:lang="uz">Telefondagi Alligator</caption>
       <caption xml:lang="zh-CN">手机上的 Aligator</caption>
       <caption xml:lang="zh-TW">手機上的 Alligator</caption>
       <image>https://cdn.kde.org/screenshots/alligator/alligator-mobile.png</image>
@@ -330,6 +335,7 @@
         <p xml:lang="sv">Översättningsuppdatering</p>
         <p xml:lang="tr">Çeviri güncellemeleri</p>
         <p xml:lang="uk">Оновлення перекладів</p>
+        <p xml:lang="uz">Tarjimalarni yangilaş</p>
         <p xml:lang="zh-CN">译文更新</p>
         <p xml:lang="zh-TW">翻譯更新</p>
       </description>
@@ -375,6 +381,7 @@
           <li xml:lang="sv">Stöd för Qt6-baserat bygge</li>
           <li xml:lang="tr">Qt6 tabanlı yapı desteği</li>
           <li xml:lang="uk">Підтримка збирання на основі Qt6</li>
+          <li xml:lang="uz">Qt6 asosidagi yiğişni qöllab-quvvatlaş</li>
           <li xml:lang="zh-CN">基于 Qt6 的版本的支持</li>
           <li xml:lang="zh-TW">支援 Qt6 編譯</li>
         </ul>
@@ -415,6 +422,7 @@
           <li xml:lang="sv">Allmän omstrukturering av kod och översättningsuppdateringar</li>
           <li xml:lang="tr">Kod düzenlemesi ve çeviri güncellemeleri</li>
           <li xml:lang="uk">Загальне переформатування програмного коду та оновлення перекладів</li>
+          <li xml:lang="uz">Umumiy kodni refaktoring qiliş va tarjimalarni yangilaş</li>
           <li xml:lang="zh-CN">常规代码重构和翻译更新</li>
           <li xml:lang="zh-TW">一些程式碼重構與翻譯更新</li>
         </ul>
@@ -455,6 +463,7 @@
           <li xml:lang="sv">Radbryt posttitel</li>
           <li xml:lang="tr">Girdi başlığını kaydır</li>
           <li xml:lang="uk">Перенесення заголовка запису</li>
+          <li xml:lang="uz">Yozuv sarlavhasini satrga siğdiriş</li>
           <li xml:lang="zh-CN">标题自动换行</li>
           <li xml:lang="zh-TW">讓項目標題自動換行</li>
           <li>Refresh all feeds on startup, and do not require manual refresh</li>
@@ -488,6 +497,7 @@
           <li xml:lang="sv">Uppdatera alla kanaler vid start och kräv ingen manuell uppdatering</li>
           <li xml:lang="tr">Tüm beslemeleri başlangıçta yenile ve elle yenilemeye gereksinim duyma</li>
           <li xml:lang="uk">Оновлення усіх подач під час запуску, без потреби у оновленні вручну</li>
+          <li xml:lang="uz">Işga tuşganda barça lentalarni yangilaş va qölda yangilaşni talab qilmaslik</li>
           <li xml:lang="zh-CN">启动时刷新所有订阅，不需要手动刷新</li>
           <li xml:lang="zh-TW">啟動時重新整理所有 feed，不再要求手動重新整理</li>
           <li>Add page to view all entries in one list</li>
@@ -521,6 +531,7 @@
           <li xml:lang="sv">Lägg till sida för att visa alla poster i en lista</li>
           <li xml:lang="tr">Tüm girdileri tek bir sayfada görüntüleme sayfası</li>
           <li xml:lang="uk">Додано сторінку перегляду усіх записів в одному списку</li>
+          <li xml:lang="uz">Barça yozuvlarni bitta röyxatda köriş uçun sahifa qöşiş</li>
           <li xml:lang="zh-CN">添加页面以查看一个列表中的所有条目</li>
           <li xml:lang="zh-TW">新增以統一清單檢視所有項目的頁面</li>
           <li>Fix crash on refreshing</li>
@@ -554,6 +565,7 @@
           <li xml:lang="sv">Rätta krasch vid uppdatering</li>
           <li xml:lang="tr">Yenileme sırasındaki çökmeyi onar</li>
           <li xml:lang="uk">Усунено аварійне завершення роботи при оновленні даних</li>
+          <li xml:lang="uz">Yangilaşdagi nosozlikni tuzatiş</li>
           <li xml:lang="zh-CN">修复刷新时崩溃的问题</li>
           <li xml:lang="zh-TW">修正重新整理時可能會發生的崩潰</li>
           <li>Allow to filter read entries</li>
@@ -587,6 +599,7 @@
           <li xml:lang="sv">Tillåt filtrering av lästa poster</li>
           <li xml:lang="tr">Okunmuş girdileri süzmeye olanak tanı</li>
           <li xml:lang="uk">Уможливлено фільтрування прочитаних записів</li>
+          <li xml:lang="uz">Öqilgan yozuvlarni filtrlaşga ruxsat beriş</li>
           <li xml:lang="zh-CN">现可过滤掉已读条目</li>
           <li xml:lang="zh-TW">允許過濾已讀項目</li>
         </ul>
@@ -627,6 +640,7 @@
           <li xml:lang="sv">Rätta minnesläcka när kanaler hämtas</li>
           <li xml:lang="tr">Beslemeleri getirirken oluşan bellek sızıntısını önle</li>
           <li xml:lang="uk">Виправлено виток пам'яті при отриманні подач</li>
+          <li xml:lang="uz">Lentalarni olişda xotira oqişini tuzatiş</li>
           <li xml:lang="zh-CN">修复获取订阅时内存泄漏的问题</li>
           <li xml:lang="zh-TW">修正抓取 feed 時的記憶體滴漏</li>
         </ul>
@@ -671,6 +685,7 @@
         <p xml:lang="sv">Plasma Mobile Gear 21.06 utgåva</p>
         <p xml:lang="tr">Plasma Cep Gear 21.06 yayımı</p>
         <p xml:lang="uk">Випуск Plasma Mobile Gear 21.06</p>
+        <p xml:lang="uz">Plasma Mobile Gear 21.06 relizi</p>
         <p xml:lang="zh-CN">Plasma Mobile Gear 21.06</p>
         <p xml:lang="zh-TW">Plasma 行動 Gear 21.06 釋出</p>
         <ul>
@@ -705,6 +720,7 @@
           <li xml:lang="sv">Rätta höjd på storleksändrade bilder</li>
           <li xml:lang="tr">Yeniden boyutlandırılmış görsellerin yüksekliğini düzelt</li>
           <li xml:lang="uk">Виправлено висоту зображень зі зміненими розмірами</li>
+          <li xml:lang="uz">Ölçami özgartirilgan rasmlar balandligini tuzatiş</li>
           <li xml:lang="zh-CN">修复缩放图像的高度问题</li>
           <li xml:lang="zh-TW">修正調整大小後影像的高度</li>
         </ul>
