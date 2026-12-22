@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: alligator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 01:03+0000\n"
-"PO-Revision-Date: 2026-08-03 19:37+0200\n"
+"PO-Revision-Date: 2026-12-15 20:00+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
 "Language: nn\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 "X-Environment: kde\n"
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
@@ -227,20 +227,16 @@ msgid "Open in Browser"
 msgstr "Opna i nettlesar"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Mark all read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Unread"
-msgstr "Merk alle som lesne"
+msgstr "Merk som ulesen"
 
 #: qml/EntryPage.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Mark all read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Mark as Read"
-msgstr "Merk alle som lesne"
+msgstr "Merk som lesen"
 
 #: qml/EntryPage.qml:151
 #, kde-format
@@ -480,7 +476,7 @@ msgstr "månadar"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show oldest articles first"
-msgstr ""
+msgstr "Vis eldste artiklar først"
 
 #: qml/SettingsPage.qml:69
 #, kde-format
