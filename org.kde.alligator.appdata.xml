@@ -483,7 +483,7 @@
           <li xml:lang="ka">ყველა ლენტის განახლება გაშვებისას და არ სჭირდება ხელით განახლება</li>
           <li xml:lang="ko">시작할 때 모든 피드를 새로 고쳐서 수동 새로 고침이 필요하지 않음</li>
           <li xml:lang="lt">Programos paleidimo metu įkelti iš naujo visus kanalus ir nereikalauti įkėlimo iš naujo rankiniu būdu</li>
-          <li xml:lang="lv">Palaižot pārlādēt visas plūsmas un neprasīt manuālu pārlādi</li>
+          <li xml:lang="lv">Palaižot atsvaidzināt visas plūsmas un neprasīt manuālu atsvaidzināšanu</li>
           <li xml:lang="nl">Alle feeds bij opstarten vernieuwen en vereist geen handmatige vernieuwing</li>
           <li xml:lang="nn">Oppdater alle kjeldene ved oppstart, og ikkje krev manuell oppdatering</li>
           <li xml:lang="pt-BR">Atualizar todos os feeds na inicialização e não requerer atualização manual</li>
@@ -551,7 +551,7 @@
           <li xml:lang="ka">გასწორდა ავარიული დასრულება განახლებისას</li>
           <li xml:lang="ko">새로 고침 시 충돌 해결</li>
           <li xml:lang="lt">Ištaisyta strigtis įkeliant iš naujo</li>
-          <li xml:lang="lv">Labota avarēšana pārlādējot</li>
+          <li xml:lang="lv">Labota avarēšana atsvaidzinot</li>
           <li xml:lang="nl">Crash bij vernieuwen opgelost</li>
           <li xml:lang="nn">Retta krasj ved oppfrisking</li>
           <li xml:lang="pt-BR">Corrigido o problema que causava o fechamento inesperado do aplicativo ao atualizar</li>
